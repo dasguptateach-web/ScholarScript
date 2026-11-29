@@ -876,3 +876,10 @@
 [2026-11-29 10:42:25]   Output: C:\Users\81\ScholarScript\public
 [2026-11-29 10:42:25]   
 [2026-11-29 10:42:25] === STEP 7/8: Committing and pushing to GitHub ===
+[2026-11-29 10:42:32]   PUSH ERROR: fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. remote: Invalid username or token. Password authentication is not supported for Git operations. fatal: Authentication failed for 'https://github.com/dasguptateach-web/ScholarScript.git/'
+[2026-11-29 10:42:35]   Retry 2...
+[2026-11-29 10:42:39]   PUSH ERROR: fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. remote: Invalid username or token. Password authentication is not supported for Git operations. fatal: Authentication failed for 'https://github.com/dasguptateach-web/ScholarScript.git/'
+[2026-11-29 10:42:42]   Retry 3...
+[2026-11-29 10:42:45]   PUSH ERROR: fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. remote: Invalid username or token. Password authentication is not supported for Git operations. fatal: Authentication failed for 'https://github.com/dasguptateach-web/ScholarScript.git/'
+[2026-11-29 10:42:45] FAILED - check log above
+[2026-11-29 10:42:45] Archived to _Processed

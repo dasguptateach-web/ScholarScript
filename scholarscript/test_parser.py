@@ -54,19 +54,32 @@ def try_parse_answer_key(text):
         answers[int(m_.group(1))] = m_.group(2).upper()
     return answers
 
+CONTENT_DIRS = [
+    Path("content") / "papers",
+    Path("content") / "creative-writing",
+]
+
+# Trailing "[PYQ ...]" tags are informational only — never part of an option
+PYQ_TAIL_RE = re.compile(r'\s*\[PYQ[^\]]*\]\s*$', re.IGNORECASE)
+
+def _clean(s):
+    return PYQ_TAIL_RE.sub('', s).strip()
+
 def try_parse_questions(text):
     questions = []
     for m in QUESTION_RE.finditer(text):
         qid = int(m.group(1))
-        qtext = m.group(2).strip()
-        opt_a = m.group(3).strip()
-        opt_b = m.group(4).strip()
-        opt_c = m.group(5).strip()
-        opt_d = m.group(6).strip()
+        qtext = _clean(m.group(2))
+        options = [
+            _clean(m.group(3)),
+            _clean(m.group(4)),
+            _clean(m.group(5)),
+            _clean(m.group(6)),
+        ]
         questions.append({
             "id": qid,
             "question": qtext,
-            "options": [opt_a, opt_b, opt_c, opt_d],
+            "options": options,
         })
     return questions
 
@@ -140,20 +153,23 @@ def write_test_data(test_data):
     return True
 
 def main():
-    papers_dir = CONTENT_DIR / "papers"
-    if not papers_dir.exists():
-        print("  No content/papers directory found.")
-        return 0
     created = 0
-    for f in sorted(papers_dir.glob("*.md")):
-        try:
-            data = process_paper(f)
-            if data and write_test_data(data):
-                print(f"  [TEST] {f.name} -> data/tests/{data['slug']}.json")
-                created += 1
-        except Exception as e:
-            print(f"  [ERROR] {f.name}: {e}", file=sys.stderr)
-    if created:
+    papers_found = False
+    for content_dir in CONTENT_DIRS:
+        if not content_dir.exists():
+            continue
+        for f in sorted(content_dir.glob("*.md")):
+            papers_found = True
+            try:
+                data = process_paper(f)
+                if data and write_test_data(data):
+                    print(f"  [TEST] {f.name} -> data/tests/{data['slug']}.json")
+                    created += 1
+            except Exception as e:
+                print(f"  [ERROR] {f.name}: {e}", file=sys.stderr)
+    if not papers_found:
+        print("  No content directories found.")
+    elif created:
         print(f"  Created {created} test(s)")
     else:
         print("  No new tests created (no MCQ papers with answer keys found)")
