@@ -9,6 +9,15 @@ from .models import ContentItem
 from .parser import slugify
 
 
+# ── Markdown formatting patterns for pasted/extracted text ──────────────
+_BULLET_RE = re.compile(r'^[•●▪◦‣∙·※*+–—-]\s+(.+)$')
+_NUM_ITEM_RE = re.compile(r'^(\d+)[\.\)]\s+(.+)$')
+_LABEL_RE = re.compile(r"^([A-Z][A-Za-z'’\-]*(?:\s+[A-Za-z][A-Za-z'’\-]*){0,3})\s*:\s+(.+)$")
+_STRUCT_HEAD_RE = re.compile(
+    r'^(?:Stanza|Chapter|Section|Part|Act|Scene|Book|Appendix|Module|Unit|Topic)\b',
+    re.IGNORECASE)
+
+
 # Optional import guards
 _HAS_DOCX = False
 _HAS_PDF = False
@@ -83,6 +92,117 @@ class IngestionEngine:
 
         return self.results
 
+    def ingest_text(self, text: str, title: str = "", author: str = "",
+                    content_type: str = "") -> dict:
+        """Process raw pasted text through the same pipeline as uploaded files.
+
+        Cleans the text, derives title/tags/DOI, converts to formatted
+        Markdown and saves it to /content (papers or creative-writing).
+        """
+        from .cleaners import clean_text as ct
+
+        result = {
+            "file": "(pasted text)",
+            "status": "pending",
+            "title": "",
+            "type": content_type or "paper",
+            "output": "",
+            "error": "",
+        }
+
+        try:
+            text = ct(text or "")
+            if not text.strip():
+                result["status"] = "error"
+                result["error"] = "Pasted text is empty"
+                return result
+
+            # Re-join hyphenated line-breaks (common when pasting from PDFs)
+            text = re.sub(r"(\w)-\n([a-z])", r"\1\2", text)
+
+            lines = text.strip().split("\n")
+
+            # Derive title from the text itself unless one was supplied
+            derived_title = (title or "").strip()
+            body_start = 0
+            if not derived_title:
+                for i, line in enumerate(lines[:5]):
+                    s = line.strip()
+                    if not s:
+                        continue
+                    if re.match(r"^#{1,3}\s+\S", s):
+                        derived_title = re.sub(r"^#{1,3}\s+", "", s).strip()
+                        body_start = i + 1
+                        break
+                    if len(s) <= 90 and not s.rstrip().endswith((".", ",", ";", ":")):
+                        derived_title = s
+                        body_start = i + 1
+                        break
+                    break
+            if not derived_title:
+                first_sentence = re.split(r"(?<=[.!?])\s+", text.strip(), maxsplit=1)[0]
+                words = first_sentence.split()
+                derived_title = " ".join(words[:10]).rstrip(".,;:")
+                if len(words) > 10:
+                    derived_title += "..."
+                derived_title = derived_title.title()
+
+            # Strip a balanced pair of wrapping quotes from the title
+            if (len(derived_title) >= 2 and derived_title[0] in '"“\''
+                    and derived_title[-1] in '"”\''):
+                derived_title = derived_title[1:-1].strip()
+
+            body = "\n".join(lines[body_start:]).strip() if body_start else text.strip()
+
+            content_type = content_type or self._detect_type(body)
+            tags = self._extract_keywords(body, max_keywords=5)
+            paper_url = self._extract_doi_or_link(text)
+            date = datetime.now().strftime("%Y-%m-%d")
+            md_body = self._text_to_markdown(body)
+
+            # Drop a duplicate leading heading that repeats the title
+            first_heading = re.match(r"^##\s+(.+)$", md_body, re.MULTILINE)
+            if first_heading and first_heading.group(1).strip().lower() == derived_title.strip().lower():
+                md_body = md_body[first_heading.end():].lstrip("\n")
+
+            front_matter = self._build_front_matter(
+                title=derived_title,
+                date=date,
+                tags=tags,
+                content_type=content_type,
+                paper_url=paper_url,
+                author=author,
+                timestamp=datetime.now().isoformat(timespec="seconds"),
+            )
+
+            if content_type == "creative-writing":
+                out_dir = self.content_dir / "creative-writing"
+            else:
+                out_dir = self.content_dir / "papers"
+            out_dir.mkdir(exist_ok=True)
+
+            slug = slugify(derived_title)
+            out_path = out_dir / f"{slug}.md"
+            n = 2
+            while out_path.exists():
+                out_path = out_dir / f"{slug}-{n}.md"
+                n += 1
+
+            with open(out_path, "w", encoding="utf-8") as f:
+                f.write(front_matter)
+                f.write("\n")
+                f.write(md_body)
+
+            result["status"] = "success"
+            result["title"] = derived_title
+            result["type"] = content_type
+            result["output"] = str(out_path)
+        except Exception as e:
+            result["status"] = "error"
+            result["error"] = str(e)
+
+        return result
+
     def _process_single(self, filepath: Path) -> dict:
         result = {
             "file": filepath.name,
@@ -113,6 +233,7 @@ class IngestionEngine:
                 tags=tags,
                 content_type=content_type,
                 paper_url=paper_url,
+                timestamp=datetime.now().isoformat(timespec="seconds"),
             )
 
             if content_type == "creative-writing":
@@ -330,24 +451,37 @@ class IngestionEngine:
         if total_words < 10:
             return "paper"
 
+        lower = text.lower()
+        # Unmistakable analytical/study-guide phrases always mean a paper,
+        # even when the guide quotes a full poem line-by-line.
+        analytical_phrases = (
+            "study guide", "study notes", "critical analysis", "close reading",
+            "detailed study", "questions and answers", "exam questions",
+            "ugc net", "introduction and conclusion",
+        )
+        if any(phrase in lower for phrase in analytical_phrases):
+            return "paper"
+
         # Check for poetic patterns (short lines, rhyming patterns)
         poetic_indicators = 0
         long_prose_lines = 0
-        for line in lines[:50]:
+        non_empty_lines = 0
+        for line in lines[:80]:
             stripped = line.strip()
             if not stripped:
                 continue
+            non_empty_lines += 1
             word_count = len(stripped.split())
             if word_count <= 8:
                 poetic_indicators += 1
             elif word_count > 20:
                 long_prose_lines += 1
 
-        sample_lines = min(len(lines[:50]), 50)
-        if sample_lines > 0:
-            poetry_ratio = poetic_indicators / sample_lines
-            prose_ratio = long_prose_lines / sample_lines
-            if poetry_ratio > 0.4 and prose_ratio < 0.2:
+        if non_empty_lines > 0:
+            poetry_ratio = poetic_indicators / non_empty_lines
+            # A study guide that quotes a poem still has long analytical
+            # paragraphs; a pure poem/creative piece has none.
+            if poetry_ratio > 0.4 and long_prose_lines == 0:
                 return "creative-writing"
 
         return "paper"
@@ -360,11 +494,13 @@ class IngestionEngine:
         words = re.findall(r'\b[a-zA-Z]{3,}\b', text.lower())
         stopwords = {
             "the", "and", "for", "are", "but", "not", "you", "all", "can",
-            "had", "her", "was", "one", "our", "out", "has", "have", "been",
+            "had", "her", "his", "him", "she", "its", "who", "was", "one",
+            "our", "out", "has", "have", "been", "being", "were", "whom",
             "some", "them", "then", "than", "that", "this", "which", "what",
             "when", "where", "with", "will", "their", "there", "would",
             "about", "could", "should", "also", "into", "over", "such",
-            "very", "just", "from", "they", "been", "more", "these", "those",
+            "very", "just", "from", "they", "more", "these", "those",
+            "upon", "within", "whose", "each",
         }
         words = [w for w in words if w not in stopwords and len(w) > 2]
         counter = Counter(words)
@@ -441,81 +577,223 @@ class IngestionEngine:
         return "\n\n".join(blocks)
 
     def _text_to_markdown(self, text: str, source_ext: str = "") -> str:
-        """Convert extracted text to Markdown, preserving original paragraph structure.
+        """Convert pasted/extracted text to clean, structured Markdown.
 
-        Handles two cases:
-        - Proper paragraph text (each line = one paragraph, e.g. from docx)
-        - Reflowable text (lines within a paragraph broken by newlines, e.g. from PDF)
-        Preserves question-answer patterns, poetry line breaks, and list structure.
+        Handles:
+        - blank-line-separated documents (docx/PDF extraction)
+        - single-newline Word-style pastes (each line = full paragraph)
+        - hard-wrapped PDF-style pastes (reflowed into paragraphs)
+
+        Produces proper section headings (##/###), bullet and numbered
+        lists, bold lead-ins ("Context:" ...), blockquoted poem excerpts
+        and hard line breaks where line structure matters.
         """
-        raw_blocks = re.split(r'\n\n+', text.strip())
-        md_blocks = []
+        text = text.replace('\r\n', '\n').replace('\r', '\n').strip()
+        if not text:
+            return ""
 
-        for block in raw_blocks:
-            lines = [ln.strip() for ln in block.split("\n") if ln.strip()]
+        # Single-newline text (no blank lines at all)
+        if "\n" in text and not re.search(r'\n[ \t]*\n', text):
+            lines = [l.strip() for l in text.split("\n") if l.strip()]
+            if lines and max(len(l) for l in lines) > 120:
+                # Word-style paste: each line is a full paragraph
+                text = "\n\n".join(self._group_single_newline(lines))
+            else:
+                # Hard-wrapped paste: reflow into paragraphs first
+                text = self._reflow_pdf_text(text)
+
+        blocks = re.split(r'\n[ \t]*\n', text)
+        md_parts = []
+
+        for block in blocks:
+            lines = [l.strip() for l in block.split("\n") if l.strip()]
             if not lines:
                 continue
 
-            first_line = lines[0]
-            joined = " ".join(lines)
-            joined = re.sub(r'\s+', ' ', joined).strip()
-            total_words = len(joined.split())
-            ends_with_period = joined.rstrip().endswith(('.', '!', '?'))
-            starts_with_q = bool(re.match(r'^(?:Q|Question|Ans|Answer|Solution)[\.\:\s]', first_line, re.IGNORECASE))
-            has_numbered_lines = all(bool(re.match(r'^[\d\(\)\[\]\.\s]{1,6}\S', l) or l.startswith(('Q.', 'A.', 'Q:', 'A:'))) for l in lines[:5])
-
-            # Detect heading: short, all-caps, numbered, or standalone title-like line
-            is_heading = (
-                total_words <= 12
-                and first_line == first_line.upper()
-                and total_words >= 2
-                and not ends_with_period
-            ) or (
-                total_words <= 15
-                and re.match(r'^(?:CHAPTER|Chapter|SECTION|Section|\d+[\.\)])\s', first_line, re.IGNORECASE)
-            ) or (
-                total_words <= 8
-                and not ends_with_period
-                and total_words >= 1
-                and (first_line[0].isupper() if first_line else False)
-            ) or (
-                total_words <= 12
-                and not ends_with_period
-                and total_words >= 2
-                and all(w[0].isupper() for w in first_line.split() if w)
-            )
-
-            if is_heading:
-                md_blocks.append(f"## {joined}")
-                md_blocks.append("")
+            if len(lines) == 1:
+                md_parts.append(self._format_paragraph(lines[0]))
+                md_parts.append("")
                 continue
 
-            # Preserve QA pairs, numbered lists, and multi-line structure
-            if starts_with_q or has_numbered_lines:
-                md_blocks.append("\n".join(lines))
-                md_blocks.append("")
-                continue
+            plain = [l for l in lines
+                     if not self._is_bullet(l) and not _NUM_ITEM_RE.match(l)]
+            long_ended = sum(
+                1 for l in plain
+                if len(l) > 60 and l.rstrip().endswith(('.', '!', '?', '”', '"')))
+            word_style = bool(plain) and long_ended / len(plain) >= 0.5
 
-            # Sub-heading: bold lead-in (e.g. "Introduction." at start)
-            if total_words <= 20 and ends_with_period and joined.count(' ') <= 6:
-                if not ends_with_period or joined.rstrip().endswith('?'):
-                    md_blocks.append(joined)
+            if word_style:
+                # Each line is its own paragraph
+                for l in lines:
+                    md_parts.append(self._format_paragraph(l))
+                    md_parts.append("")
+            else:
+                # Poem / list / Q&A: keep lines together with hard breaks
+                md_parts.extend(self._format_structured_lines(lines))
+                md_parts.append("")
+
+        while md_parts and not md_parts[-1].strip():
+            md_parts.pop()
+        return "\n".join(md_parts) + "\n"
+
+    # ── Markdown formatting helpers ─────────────────────────────
+
+    def _is_bullet(self, s: str) -> bool:
+        return bool(_BULLET_RE.match(s.strip()))
+
+    def _looks_num_heading(self, s: str) -> bool:
+        m = _NUM_ITEM_RE.match(s.strip())
+        if not m:
+            return False
+        rest = m.group(2).strip()
+        return len(rest.split()) <= 12 and not rest.rstrip().endswith(('.', '!', '?'))
+
+    def _is_subheading(self, s: str) -> bool:
+        words = s.split()
+        if not (2 <= len(words) <= 12):
+            return False
+        if s.rstrip().endswith(('.', '!', '?', ',', ';', ':', '”', '"', "'")):
+            return False
+        if not s[:1].isalpha() or not s[:1].isupper():
+            return False
+        if s.startswith(('"', "'", '“', '#', '*', '(', '[', '•', '·', '–', '—')):
+            return False
+        if _STRUCT_HEAD_RE.match(s):
+            return True
+        caps = sum(1 for w in words if w[:1].isupper())
+        if caps / len(words) >= 0.6:
+            return True
+        return s == s.upper() and len(s) >= 5
+
+    def _is_poem_line(self, s: str) -> bool:
+        if not s:
+            return False
+        if self._is_bullet(s) or _NUM_ITEM_RE.match(s):
+            return False
+        if len(s) > 90:
+            return False
+        if s.rstrip().endswith(('!', '?')):
+            return False
+        # Short period-ended lines can be verse (stanza endings);
+        # long ones are prose paragraphs
+        if s.rstrip().endswith('.') and len(s) > 60:
+            return False
+        if s[:1] in ('"', '“', '#', '*'):
+            return False
+        if self._is_subheading(s):
+            return False
+        return True
+
+    def _format_bullet(self, s: str) -> str:
+        m = _BULLET_RE.match(s.strip())
+        if not m:
+            return s.strip()
+        item = m.group(1).strip()
+        lm = _LABEL_RE.match(item)
+        if lm and len(lm.group(1)) <= 32 and len(lm.group(2)) >= 10:
+            return f"- **{lm.group(1)}:** {lm.group(2)}"
+        return f"- {item}"
+
+    def _format_paragraph(self, s: str) -> str:
+        s = s.strip()
+        if self._is_bullet(s):
+            return self._format_bullet(s)
+        m = _NUM_ITEM_RE.match(s)
+        if m:
+            rest = m.group(2).strip()
+            if len(rest.split()) <= 12 and not rest.rstrip().endswith(('.', '!', '?')):
+                return f"## {s}"
+            return s
+        if self._is_subheading(s):
+            return f"### {s}"
+        m = _LABEL_RE.match(s)
+        if m and len(m.group(2)) >= 20:
+            return f"**{m.group(1)}:** {m.group(2)}"
+        return s
+
+    def _group_single_newline(self, lines: list) -> list:
+        """Group Word-style single-newline lines into logical blocks.
+
+        Consecutive bullet lines, numbered items, quoted lines and
+        poem-like lines stay together as one block; every other line
+        becomes its own paragraph block.
+        """
+        blocks = []
+        i, n = 0, len(lines)
+        while i < n:
+            l = lines[i].strip()
+            if self._is_bullet(l):
+                j = i
+                while j < n and self._is_bullet(lines[j].strip()):
+                    j += 1
+                blocks.append("\n".join(x.strip() for x in lines[i:j]))
+                i = j
+            elif _NUM_ITEM_RE.match(l) and not self._looks_num_heading(l):
+                j = i
+                while (j < n and _NUM_ITEM_RE.match(lines[j].strip())
+                       and not self._looks_num_heading(lines[j].strip())):
+                    j += 1
+                blocks.append("\n".join(x.strip() for x in lines[i:j]))
+                i = j
+            elif l[:1] in ('"', '“'):
+                # Multi-line quotation: first line opens with a quote mark,
+                # verse-like lines follow, last line closes with a quote mark
+                j = i + 1
+                closed = l.rstrip().endswith(('"', '”')) and len(l) > 1
+                while j < n and not closed:
+                    nxt = lines[j].strip()
+                    if nxt[:1] not in ('"', '“') and not self._is_poem_line(nxt):
+                        break
+                    if nxt.rstrip().endswith(('"', '”')):
+                        closed = True
+                    j += 1
+                blocks.append("\n".join(x.strip() for x in lines[i:j]))
+                i = j
+            elif self._is_poem_line(l):
+                j = i
+                while j < n and self._is_poem_line(lines[j].strip()):
+                    j += 1
+                if j - i >= 3:
+                    blocks.append("\n".join(x.strip() for x in lines[i:j]))
                 else:
-                    md_blocks.append(f"**{joined}**")
-                md_blocks.append("")
+                    blocks.extend(x.strip() for x in lines[i:j])
+                i = j
+            else:
+                blocks.append(l)
+                i += 1
+        return blocks
+
+    def _format_structured_lines(self, lines: list) -> list:
+        """Format a poem/list/Q&A block: keep line structure with hard breaks."""
+        out = []
+
+        # Multi-line quotation (>= 2 lines): blockquote the whole block
+        if len(lines) >= 2 and lines[0].strip()[:1] in ('"', '“'):
+            for q in lines:
+                out.append("> " + q.strip() + "  ")
+            out.append("")
+            return out
+
+        i, n = 0, len(lines)
+        while i < n:
+            l = lines[i].strip()
+            if self._is_bullet(l):
+                while i < n and self._is_bullet(lines[i].strip()):
+                    out.append(self._format_bullet(lines[i].strip()))
+                    i += 1
+                out.append("")
                 continue
+            f = self._format_paragraph(l)
+            if f.startswith("##") or f.startswith("- ") or _NUM_ITEM_RE.match(f):
+                out.append(f)
+            else:
+                out.append(f + "  ")
+            i += 1
+        return out
 
-            # Preserve multi-line structure if lines are short or start with dashes/numbers
-            if len(lines) > 1 and any(len(l) < 60 for l in lines):
-                md_blocks.append("\n".join(lines))
-                md_blocks.append("")
-                continue
-
-            # Regular paragraph
-            md_blocks.append(joined)
-            md_blocks.append("")
-
-        return "\n".join(md_blocks)
+    @staticmethod
+    def _yaml_escape(s: str) -> str:
+        return s.replace('\\', '\\\\').replace('"', '\\"')
 
     @staticmethod
     def _yaml_quote(value: str) -> str:
@@ -523,11 +801,16 @@ class IngestionEngine:
         return f'"{escaped}"'
 
     def _build_front_matter(self, title: str, date: str, tags: list,
-                            content_type: str, paper_url: str = "") -> str:
+                            content_type: str, paper_url: str = "",
+                            author: str = "", timestamp: str = "") -> str:
         lines = ["---"]
-        lines.append(f"title: {self._yaml_quote(title)}")
+        lines.append(f'title: "{self._yaml_escape(title)}"')
         lines.append(f"date: {date}")
         lines.append(f"type: {content_type}")
+        if timestamp:
+            lines.append(f"timestamp: {timestamp}")
+        if author:
+            lines.append(f'author: "{self._yaml_escape(author)}"')
         if tags:
             lines.append(f"tags: [{', '.join(tags)}]")
         if paper_url:
