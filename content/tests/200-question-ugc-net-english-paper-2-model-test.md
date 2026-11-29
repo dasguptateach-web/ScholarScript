@@ -8,8 +8,8 @@ total_questions: 200
 ---
 ## 200 Question Ugc Net English (Paper 2) Model Test
 
-ANSWER KEY 
+Practice test with 200 questions
 
-**200 questions** (199 with answer keys)
+**200 questions** (200 with answer keys)
 
 [Take the interactive test]({{ site.base_url }}/test/200-question-ugc-net-english-paper-2-model-test/)

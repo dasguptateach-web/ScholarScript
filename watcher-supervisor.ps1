@@ -1,6 +1,7 @@
 # ScholarScript Watcher Supervisor - keeps the pipeline running 24x7
 # Robust: uses PID files for detection; launches watcher shell-detached
-$projectDir = "D:\ScholarScript"
+# Project dir is auto-detected from this script's own location.
+$projectDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $watcher = "$projectDir\desktop-drop.ps1"
 $logFile = "$projectDir\desktop-drop.log"
 $lockFile = "$env:TEMP\scholarscript-drop.lock"

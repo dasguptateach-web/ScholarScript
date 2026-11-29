@@ -8,7 +8,7 @@ total_questions: 75
 ---
 ## UGC NET English Paper 2: Most Probable Question Paper (December 2026)
 
-75 Questions Â· 150 Marks (2 Marks Each) Â· 2 Hours Â· No Negative Marking
+75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
 
 **75 questions** (75 with answer keys)
 

@@ -215,7 +215,7 @@ The three scholars remark on the "dreadful night's" shrieks and cries and discov
 ## ACT V, CHORUS
 
 The chorus remarks on Faustus's wayward path: "Cut is the branch that might have grown full straight/And burned is Apollo's laurel bough/That sometime grew within this learned man."Warning the audience to "regard his hellish fall," the chorus ends with a reminder of what happens to those who "practice more than heavenly power permits."
-## ### CHARACTER OF DOCTOR FAUSTUS
+### CHARACTER OF DOCTOR FAUSTUS
 
 ## Introduction: The Tragic Hero
 All the tragic heroes of Marlowe are towering figures of superman size rising head and shoulders above all other minor characters of the plays and completely dominating over them. By the side of these titanic characters the minor ones look like tiny Lilliputians moving around towering Gulliver.

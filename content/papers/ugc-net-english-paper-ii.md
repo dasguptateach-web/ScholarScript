@@ -173,7 +173,10 @@ Better to provide the line in the question: "The line 'And the ripe harvest of t
 
 Given constraints, I will write a question that references a known example:
 
-Question: In Pope's Essay on Criticism, the line "A needless Alexandrine ends the song" contains a pyrrhic + spondee sequence in the final two feet ("ends the song"). This rhythmic effect primarily: (A) Speeds up the line to mimic the Alexandrine's length (B) Slows the line, creating a heavy, conclusive weight (C) Creates anapestic gallop
+Question: In Pope's Essay on Criticism, the line "A needless Alexandrine ends the song" contains a pyrrhic + spondee sequence in the final two feet ("ends the song"). This rhythmic effect primarily:
+(A) Speeds up the line to mimic the Alexandrine's length
+(B) Slows the line, creating a heavy, conclusive weight
+(C) Creates anapestic gallop
     (D) Eliminates the caesura
 
 Answer: (B) -- the pyrrhic (ends the) + spondee (song) slows the line, mimicking the very "needless" extension it criticises.
@@ -276,7 +279,7 @@ Revised: The line "The lowing herd wind slowly o'er the lea" (Gray) contains a m
     (A) Rhyme royal
     (B) Ottava rima
     (C) Terza rima
-    (D) Rime couÃ©e
+    (D) Rime couée
 
 **42.** In Byron's Don Juan, the ottava rima stanza (ABABABCC) is deployed primarily for
     (A) Solemn epic grandeur

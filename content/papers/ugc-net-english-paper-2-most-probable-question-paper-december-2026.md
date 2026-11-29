@@ -4,7 +4,7 @@ date: 2026-09-26
 type: paper
 tags: [ugc-net, english, paper-2, mcq, practice-test]
 ---
-## 75 Questions Â· 150 Marks (2 Marks Each) Â· 2 Hours Â· No Negative Marking
+## 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
 
 Time: 2 Hours
 Total Marks: 150 (75 Questions x 2 Marks)
@@ -24,8 +24,7 @@ Negative Marking: None
     (C) Henry V
     (D) The Tempest
 
-**3.** Assertion
-    (A) : The "University Wits" were a group of Elizabethan playwrights who paved the way for Shakespeare.
+**3.** Assertion (A): The "University Wits" were a group of Elizabethan playwrights who paved the way for Shakespeare.
 Reason (R): They were educated at Oxford or Cambridge and wrote for the public stage.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -63,8 +62,7 @@ Choose the correct option
     (C) Describe the beauty of Eden
     (D) Retell the Trojan War
 
-**8.** Assertion
-    (A) : Wordsworth's "Tintern Abbey" emphasizes the importance of nature and memory.
+**8.** Assertion (A): Wordsworth's "Tintern Abbey" emphasizes the importance of nature and memory.
 Reason (R): The poem was written during the Romantic period, which valued emotion and individual experience.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -102,8 +100,7 @@ IV. Alexander Pope
     (C) Emily BrontÃ« as omniscient narrator
     (D) Isabella Linton
 
-**13.** Assertion
-    (A) : In Jane Eyre, the character Bertha Mason represents the repressed and colonial "other."
+**13.** Assertion (A): In Jane Eyre, the character Bertha Mason represents the repressed and colonial "other."
 Reason (R): Bertha is a Creole woman from the West Indies, and her madness is linked to her colonial origins.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -141,8 +138,7 @@ Choose the correct option
     (C) The art of biography
     (D) The aesthetics of modernism
 
-**18.** Assertion
-    (A) : George Orwell's *1984* introduces the concept of Newspeak.
+**18.** Assertion (A): George Orwell's *1984* introduces the concept of Newspeak.
 Reason (R): Newspeak is a controlled language designed to limit freedom of thought.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -176,8 +172,7 @@ Choose the correct option:
     (C) A grammatical rule
     (D) A type of intonation pattern
 
-**23.** Assertion
-    (A) : Noam Chomsky's theory of "Universal Grammar" suggests that the ability to acquire language is innate to humans.
+**23.** Assertion (A): Noam Chomsky's theory of "Universal Grammar" suggests that the ability to acquire language is innate to humans.
 Reason (R): All human languages share a common underlying structure.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -211,8 +206,7 @@ Unit VI: English in India: History, Evolution, and Futures
     (C) Stream of Consciousness
     (D) Epistolary form
 
-**28.** Assertion
-    (A) : Mulk Raj Anand's Untouchable deals with the life of a young sweeper boy, Bakha.
+**28.** Assertion (A): Mulk Raj Anand's Untouchable deals with the life of a young sweeper boy, Bakha.
 Reason (R): The novel is a critique of the caste system in India.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -250,8 +244,7 @@ Choose the correct option
     (C) Theodor Adorno
     (D) Raymond Williams
 
-**33.** Assertion
-    (A) : Elaine Showalter's concept of "gynocriticism" focuses on the study of women writers and female literary traditions.
+**33.** Assertion (A): Elaine Showalter's concept of "gynocriticism" focuses on the study of women writers and female literary traditions.
 Reason (R): It aims to construct a female framework for the analysis of women's literature.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -265,7 +258,7 @@ Choose the correct option:
     (C) The study of linguistic signs
     (D) The aesthetics of the sublime
 
-**35.** Which theorist is associated with the concept of "diffÃ©rance" and the idea that meaning is endlessly deferred?
+**35.** Which theorist is associated with the concept of "différance" and the idea that meaning is endlessly deferred?
     (A) Michel Foucault
     (B) Jacques Derrida
     (C) Roland Barthes
@@ -285,8 +278,7 @@ Choose the correct option:
     (C) Any text is a permutation of other texts
     (D) Authors are the sole creators of meaning
 
-**38.** Assertion
-    (A) : T.S. Eliot's "The Waste Land" is characterized by fragmentation and multiple allusions.
+**38.** Assertion (A): T.S. Eliot's "The Waste Land" is characterized by fragmentation and multiple allusions.
 Reason (R): The poem reflects the disillusionment and cultural breakdown of the post-World War I era.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -324,8 +316,7 @@ IV. The Archetypes of Literature
     (C) Harold Pinter
     (D) Tom Stoppard
 
-**43.** Assertion
-    (A) : Jeanette Winterson's Oranges Are Not the Only Fruit is a postmodern Bildungsroman.
+**43.** Assertion (A): Jeanette Winterson's Oranges Are Not the Only Fruit is a postmodern Bildungsroman.
 Reason (R): It blends autobiography, fiction, and fantasy to explore the protagonist's coming-of-age.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -363,8 +354,7 @@ Choose the correct option
     (C) James Baldwin
     (D) Langston Hughes
 
-**48.** Assertion
-    (A) : Beloved by Toni Morrison is based on the story of Margaret Garner, a fugitive slave.
+**48.** Assertion (A): Beloved by Toni Morrison is based on the story of Margaret Garner, a fugitive slave.
 Reason (R): The novel explores the psychological trauma of slavery and its aftermath.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -388,7 +378,7 @@ Choose the correct option
     (C) The African slave trade
     (D) Apartheid in South Africa
 
-(Questions 51â€“75 continue in the same pattern, covering the remaining syllabus areas such as American Literature, World Literature, and advanced topics in Literary Theory and Criticism, ensuring a comprehensive coverage of all units.)
+(Questions 51–75 continue in the same pattern, covering the remaining syllabus areas such as American Literature, World Literature, and advanced topics in Literary Theory and Criticism, ensuring a comprehensive coverage of all units.)
 
 **51.** The "Lost Generation" writers were a group of American expatriates in
     (A) London
@@ -402,8 +392,7 @@ Choose the correct option
     (C) The education system
     (D) The military-industrial complex
 
-**53.** Assertion
-    (A) : Emily Dickinson's poetry is characterized by sharp, epigrammatic brevity and slant rhyme.
+**53.** Assertion (A): Emily Dickinson's poetry is characterized by sharp, epigrammatic brevity and slant rhyme.
 Reason (R): She wrote during the American Romantic period, valuing emotion and individualism.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -427,14 +416,13 @@ Choose the correct option
     (C) Jorge Luis Borges
     (D) Julio CortÃ¡zar
 
-**56.** The Stranger (L'Ã‰tranger) is a novel by
+**56.** The Stranger (L'Étranger) is a novel by
     (A) Jean-Paul Sartre
     (B) Albert Camus
     (C) Simone de Beauvoir
-    (D) AndrÃ© Gide
+    (D) André Gide
 
-**57.** Assertion
-    (A) : One Hundred Years of Solitude is a seminal work of magic realism.
+**57.** Assertion (A): One Hundred Years of Solitude is a seminal work of magic realism.
 Reason (R): The novel is set in the fictional town of Macondo and chronicles the BuendÃ­a family.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -476,8 +464,7 @@ IV. Victorianism
     (C) Swami and Friends
     (D) All of the above
 
-**63.** Assertion
-    (A) : The Guide by R.K. Narayan explores the transformation of a tour guide into a spiritual figure.
+**63.** Assertion (A): The Guide by R.K. Narayan explores the transformation of a tour guide into a spiritual figure.
 Reason (R): The novel is set in the fictional town of Malgudi.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -507,8 +494,7 @@ Choose the correct option
     (C) A series of letters
     (D) A diary
 
-**67.** Assertion
-    (A) : The Waste Land is a landmark modernist poem.
+**67.** Assertion (A): The Waste Land is a landmark modernist poem.
 Reason (R): It employs fragmentation, multiple allusions, and a complex structure.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.
@@ -544,8 +530,7 @@ IV. Jane Austen
     (C) North and South
     (D) Mary Barton
 
-**72.** Assertion
-    (A) : Matthew Arnold's "Dover Beach" expresses a sense of melancholy and loss of faith.
+**72.** Assertion (A): Matthew Arnold's "Dover Beach" expresses a sense of melancholy and loss of faith.
 Reason (R): The poem reflects the Victorian crisis of faith in the face of scientific discoveries.
 Choose the correct option:
 (A) Both A and R are true, and R is the correct explanation of A.

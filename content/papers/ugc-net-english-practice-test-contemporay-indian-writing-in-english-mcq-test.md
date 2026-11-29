@@ -298,36 +298,31 @@ tags: [test, mcq, practice, ugc-net, indian-writing]
     (C) (C), (B), (A), (D)
     (D) (B), (C), (A), (D)
 
-**46.** Assertion
-    (A) : Unaccustomed Earth carries an epigraph from Nathaniel Hawthorne. Reason (R): The epigraph is taken from Hawthorne's The Scarlet Letter and sets the tone for themes of displacement and concealment.
+**46.** Assertion (A): Unaccustomed Earth carries an epigraph from Nathaniel Hawthorne. Reason (R): The epigraph is taken from Hawthorne's The Scarlet Letter and sets the tone for themes of displacement and concealment.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
     (D) (A) is false, but (R) is true.
 
-**47.** Assertion
-    (A) : Arundhati Roy's Walking with the Comrades is an expanded version of an essay first published in Outlook magazine. Reason (R): The work is a journalistic account of the Maoist insurgency in central India.
+**47.** Assertion (A): Arundhati Roy's Walking with the Comrades is an expanded version of an essay first published in Outlook magazine. Reason (R): The work is a journalistic account of the Maoist insurgency in central India.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
     (D) (A) is false, but (R) is true.
 
-**48.** Assertion
-    (A) : The poetry collection The Bloodaxe Book of Contemporary Indian Poets (2008) was edited by Jeet Thayil. Reason (R): Thayil intended the anthology to be a definitive representation of post-1990s Indian poetry in English.
+**48.** Assertion (A): The poetry collection The Bloodaxe Book of Contemporary Indian Poets (2008) was edited by Jeet Thayil. Reason (R): Thayil intended the anthology to be a definitive representation of post-1990s Indian poetry in English.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
     (D) (A) is false, but (R) is true.
 
-**49.** Assertion
-    (A) : Amitav Ghosh's The Nutmeg's Curse argues that the climate crisis is deeply connected to colonial violence. Reason (R): Ghosh traces the origin of planetary exploitation to the Dutch nutmeg trade and the genocide in the Banda Islands.
+**49.** Assertion (A): Amitav Ghosh's The Nutmeg's Curse argues that the climate crisis is deeply connected to colonial violence. Reason (R): Ghosh traces the origin of planetary exploitation to the Dutch nutmeg trade and the genocide in the Banda Islands.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
     (D) (A) is false, but (R) is true.
 
-**50.** Assertion
-    (A) : Mahesh Dattani's Where Did I Leave My Purdah? is set against the backdrop of the Partition of India. Reason (R): The play's protagonist, Nazia, is a Kashmiri social worker dealing with communal violence.
+**50.** Assertion (A): Mahesh Dattani's Where Did I Leave My Purdah? is set against the backdrop of the Partition of India. Reason (R): The play's protagonist, Nazia, is a Kashmiri social worker dealing with communal violence.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
@@ -477,22 +472,19 @@ tags: [test, mcq, practice, ugc-net, indian-writing]
     (C) (C), (B), (A), (D)
     (D) (B), (A), (C), (D)
 
-**73.** Assertion
-    (A) : Agha Shahid Ali's Rooms Are Never Finished was a finalist for the National Book Award in the United States. Reason (R): The collection is a book-length elegy for his mother.
+**73.** Assertion (A): Agha Shahid Ali's Rooms Are Never Finished was a finalist for the National Book Award in the United States. Reason (R): The collection is a book-length elegy for his mother.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
     (D) (A) is false, but (R) is true.
 
-**74.** Assertion
-    (A) : Sudeep Sen edited The HarperCollins Book of English Poetry (2012). Reason (R): The anthology aimed to showcase the best Indian English poetry of the previous five decades.
+**74.** Assertion (A): Sudeep Sen edited The HarperCollins Book of English Poetry (2012). Reason (R): The anthology aimed to showcase the best Indian English poetry of the previous five decades.
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.
     (D) (A) is false, but (R) is true.
 
-**75.** Assertion
-    (A) : In Jhumpa Lahiri's Unaccustomed Earth, the story "Nobody's Business" deals with a character named Pranab Chakraborty. Reason (R): "Nobody's Business" is a story from the "Hema and Kaushik" trilogy. ## Answer Key for Questions 51-75
+**75.** Assertion (A): In Jhumpa Lahiri's Unaccustomed Earth, the story "Nobody's Business" deals with a character named Pranab Chakraborty. Reason (R): "Nobody's Business" is a story from the "Hema and Kaushik" trilogy. ## Answer Key for Questions 51-75
     (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).
     (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
     (C) (A) is true, but (R) is false.

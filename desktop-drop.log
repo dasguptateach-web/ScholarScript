@@ -883,3 +883,8 @@
 [2026-11-29 10:42:45]   PUSH ERROR: fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. fatal: Unable to persist credentials with the 'wincredman' credential store. See https://aka.ms/gcm/credstores for more information. remote: Invalid username or token. Password authentication is not supported for Git operations. fatal: Authentication failed for 'https://github.com/dasguptateach-web/ScholarScript.git/'
 [2026-11-29 10:42:45] FAILED - check log above
 [2026-11-29 10:42:45] Archived to _Processed
+[2026-11-29 22:19:11] [SUPERVISOR] Supervisor started (PID 7072) - keeping watcher alive 24x7
+[2026-11-29 22:19:11] [SUPERVISOR] Watcher not running - launching detached...
+[2026-11-29 22:19:11] [SUPERVISOR] Launched via Start Watcher.lnk
+[2026-11-29 22:19:12] Auto-Pipeline v3.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-29 22:19:23] [SUPERVISOR] Watcher confirmed up (PID 9884)

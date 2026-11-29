@@ -427,7 +427,7 @@ Instructions: Choose the most appropriate answer for each question.
     C) Poison
     D) A broken neck
 
-**70.** The collection Winesburg, Ohio, a cycle of interconnected short stories about a small town, was written by:
+**70.** The collection Winesburg, Ohio, a cycle of interconnected short stories about a small town, was written by:
     A) Sinclair Lewis
     B) Sherwood Anderson
     C) F. Scott Fitzgerald

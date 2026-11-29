@@ -453,7 +453,7 @@
         "The Algebra of Infinite Justice,",
         "Capitalism: A Ghost Story,",
         "Field Notes on Democracy,",
-        "Azadi: Freedom. Fascism. Fiction.\n    (A) (A), (C), (B), (D)\n    (B) (C), (A), (D), (B)\n    (C) (A), (B), (C), (D)\n    (D) (B), (A), (D), (C)"
+        "Azadi: Freedom. Fascism. Fiction."
       ],
       "answer": "A"
     },
@@ -464,7 +464,7 @@
         "Rooms Are Never Finished,",
         "These Errors Are Correct,",
         "When God Is a Traveller,",
-        "A God at the Door\n    (A) (A), (B), (C), (D)\n    (B) (B), (A), (D), (C)\n    (C) (A), (C), (B), (D)\n    (D) (D), (C), (B), (A)"
+        "A God at the Door"
       ],
       "answer": "A"
     },
@@ -475,7 +475,7 @@
         "Unaccustomed Earth,",
         "Between the Assassinations,",
         "Real Time,",
-        "The Adivasi Will Not Dance\n    (A) (C), (A), (B), (D)\n    (B) (A), (B), (C), (D)\n    (C) (B), (C), (A), (D)\n    (D) (C), (B), (A), (D)"
+        "The Adivasi Will Not Dance"
       ],
       "answer": "A"
     },
@@ -486,7 +486,7 @@
         "The Great Derangement,",
         "The Nutmeg's Curse,",
         "Age of Anger,",
-        "From the Ruins of Empire\n    (A) (D), (C), (A), (B)\n    (B) (A), (B), (C), (D)\n    (C) (C), (A), (D), (B)\n    (D) (D), (A), (C), (B)"
+        "From the Ruins of Empire"
       ],
       "answer": "D"
     },
@@ -497,15 +497,15 @@
         "Muktidham,",
         "Pah-La,",
         "The Djinns of Eidgah,",
-        "When the Crows Visit\n    (A) (C), (A), (B), (D)\n    (B) (A), (B), (C), (D)\n    (C) (C), (B), (A), (D)\n    (D) (B), (C), (A), (D)"
+        "When the Crows Visit"
       ],
       "answer": "A"
     },
     {
       "id": 46,
-      "question": "Assertion",
+      "question": "Assertion (A): Unaccustomed Earth carries an epigraph from Nathaniel Hawthorne. Reason (R): The epigraph is taken from Hawthorne's The Scarlet Letter and sets the tone for themes of displacement and concealment.",
       "options": [
-        ": Unaccustomed Earth carries an epigraph from Nathaniel Hawthorne. Reason (R): The epigraph is taken from Hawthorne's The Scarlet Letter and sets the tone for themes of displacement and concealment.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -514,9 +514,9 @@
     },
     {
       "id": 47,
-      "question": "Assertion",
+      "question": "Assertion (A): Arundhati Roy's Walking with the Comrades is an expanded version of an essay first published in Outlook magazine. Reason (R): The work is a journalistic account of the Maoist insurgency in central India.",
       "options": [
-        ": Arundhati Roy's Walking with the Comrades is an expanded version of an essay first published in Outlook magazine. Reason (R): The work is a journalistic account of the Maoist insurgency in central India.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -525,9 +525,9 @@
     },
     {
       "id": 48,
-      "question": "Assertion",
+      "question": "Assertion (A): The poetry collection The Bloodaxe Book of Contemporary Indian Poets (2008) was edited by Jeet Thayil. Reason (R): Thayil intended the anthology to be a definitive representation of post-1990s Indian poetry in English.",
       "options": [
-        ": The poetry collection The Bloodaxe Book of Contemporary Indian Poets (2008) was edited by Jeet Thayil. Reason (R): Thayil intended the anthology to be a definitive representation of post-1990s Indian poetry in English.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -536,9 +536,9 @@
     },
     {
       "id": 49,
-      "question": "Assertion",
+      "question": "Assertion (A): Amitav Ghosh's The Nutmeg's Curse argues that the climate crisis is deeply connected to colonial violence. Reason (R): Ghosh traces the origin of planetary exploitation to the Dutch nutmeg trade and the genocide in the Banda Islands.",
       "options": [
-        ": Amitav Ghosh's The Nutmeg's Curse argues that the climate crisis is deeply connected to colonial violence. Reason (R): Ghosh traces the origin of planetary exploitation to the Dutch nutmeg trade and the genocide in the Banda Islands.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -547,9 +547,9 @@
     },
     {
       "id": 50,
-      "question": "Assertion",
+      "question": "Assertion (A): Mahesh Dattani's Where Did I Leave My Purdah? is set against the backdrop of the Partition of India. Reason (R): The play's protagonist, Nazia, is a Kashmiri social worker dealing with communal violence.",
       "options": [
-        ": Mahesh Dattani's Where Did I Leave My Purdah? is set against the backdrop of the Partition of India. Reason (R): The play's protagonist, Nazia, is a Kashmiri social worker dealing with communal violence.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -772,7 +772,7 @@
         "The Rivered Earth,",
         "Capitalism: A Ghost Story,",
         "The Nutmeg's Curse,",
-        "Azadi: Freedom. Fascism. Fiction.\n    (A) (A), (B), (C), (D)\n    (B) (A), (B), (D), (C)\n    (C) (B), (A), (D), (C)\n    (D) (B), (D), (A), (C)"
+        "Azadi: Freedom. Fascism. Fiction."
       ],
       "answer": "B"
     },
@@ -783,7 +783,7 @@
         "The Big Fat City,",
         "Where Did I Leave My Purdah?,",
         "Free Outgoing,",
-        "Muktidham\n    (A) (C), (A), (D), (B)\n    (B) (A), (B), (C), (D)\n    (C) (C), (D), (A), (B)\n    (D) (B), (C), (A), (D)"
+        "Muktidham"
       ],
       "answer": "A"
     },
@@ -794,15 +794,15 @@
         "Boats on Land,",
         "The Artist of Disappearance,",
         "Real Time,",
-        "Space Gulliver: Chronicles of an Alien\n    (A) (C), (A), (B), (D)\n    (B) (A), (B), (C), (D)\n    (C) (C), (B), (A), (D)\n    (D) (B), (A), (C), (D)"
+        "Space Gulliver: Chronicles of an Alien"
       ],
       "answer": "C"
     },
     {
       "id": 73,
-      "question": "Assertion",
+      "question": "Assertion (A): Agha Shahid Ali's Rooms Are Never Finished was a finalist for the National Book Award in the United States. Reason (R): The collection is a book-length elegy for his mother.",
       "options": [
-        ": Agha Shahid Ali's Rooms Are Never Finished was a finalist for the National Book Award in the United States. Reason (R): The collection is a book-length elegy for his mother.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -811,9 +811,9 @@
     },
     {
       "id": 74,
-      "question": "Assertion",
+      "question": "Assertion (A): Sudeep Sen edited The HarperCollins Book of English Poetry (2012). Reason (R): The anthology aimed to showcase the best Indian English poetry of the previous five decades.",
       "options": [
-        ": Sudeep Sen edited The HarperCollins Book of English Poetry (2012). Reason (R): The anthology aimed to showcase the best Indian English poetry of the previous five decades.\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."
@@ -822,9 +822,9 @@
     },
     {
       "id": 75,
-      "question": "Assertion",
+      "question": "Assertion (A): In Jhumpa Lahiri's Unaccustomed Earth, the story \"Nobody's Business\" deals with a character named Pranab Chakraborty. Reason (R): \"Nobody's Business\" is a story from the \"Hema and Kaushik\" trilogy. ## Answer Key for Questions 51-75",
       "options": [
-        ": In Jhumpa Lahiri's Unaccustomed Earth, the story \"Nobody's Business\" deals with a character named Pranab Chakraborty. Reason (R): \"Nobody's Business\" is a story from the \"Hema and Kaushik\" trilogy. ## Answer Key for Questions 51-75\n    (A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
         "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
         "(A) is true, but (R) is false.",
         "(A) is false, but (R) is true."

@@ -571,13 +571,10 @@ FUTURES (Questions 101-120)
     (A) A.K. Ramanujan
     (B) Arshia Sattar
     (C) P. Lal
-    (D) Tulsidas (not translation) - (Correct answer: P. Lal or F.S. Growse) - I'll pick F.S.
+    (D) F.S. Growse
 
-Growse. Actually, a well-known English translation of Ramcharitmanas is by Growse. I'll put F.S. Growse. But typical UGC NET: they might ask "The English translation of Tulsidas's
 
-Ramcharitmanas by F.S. Growse..." I'll set: Who translated Tulsidas's Ramcharitmanas into English? (A) A.K. Ramanujan (B) F.S. Growse (C) R.K. Narayan (D) C. Rajagopalachari
 
-Answer: (B). Good. 
 **111.** The concept of "Bhasha" (vernacular) literatures versus English writing was famously debated by
     (A) Salman Rushdie and Arundhati Roy
     (B) Namvar Singh and Harish Trivedi
@@ -1004,9 +1001,8 @@ UNIT 9 - LITERARY THEORY post-World War II (Questions 161- 180)
     (A) Corpus linguistics
     (B) Quantitative linguistics
     (C) Computational linguistics
-    (D) All of these can be involved, but typically quantitative corpus linguistics - I'll set (D) All of these, but they might ask for the term "quantitative linguistics" or "corpus linguistics". A common UGC NET question: "The use of statistical and computational methods to study language is called:" (A) Corpus Linguistics (B) Computational Linguistics (C) Quantitative Linguistics (D) All of these. I'll make (D) All of these. Actually, more precise: "Quantitative linguistics" directly refers to using statistical methods. But "corpus linguistics" often uses quantitative methods. So I'll phrase: "The branch of linguistics that employs large electronic collections of texts and statistical analysis is known as:" Answer: Corpus linguistics. So I'll ask: The branch of linguistics that employs large electronic collections of texts and quantitative analysis is known as: (A) Comparative linguistics (B) Corpus linguistics (C) Sociolinguistics (D) Psycholinguistics
+    (D) All of these
 
-Answer: (B). That's better. 
 **195.** An annotated bibliography includes
     (A) Only the bibliographic details of sources
     (B) A list of sources with summary and/or evaluation of each
@@ -1039,9 +1035,9 @@ Answer: (B). That's better.
     (D) Designing book covers
 
 ## ANSWER KEY 
-**1.** B 2. B 3. C
+1. B 2. B 3. C
 
-4. C 5. B 6. C 7. C 8. B 9. C 10. C 11. C (William Archer, but Fergusson also wrote about it; standard answer is often William Archer or Francis Fergusson - actually "obligatory scene" is from French critic Francisque Sarcey, popularized by William Archer. The question expects Archer, so I'll keep Archer. I'll set the options with Archer as correct - I had C as William Archer, so it's fine.) 12. B (Satyajit Ray's film Ghare Baire is adaptation of Tagore's novel; not a stage play exactly but a film. A more accurate stage adaptation of The Home and the World might be by others, but typical NET question: "The film Ghare Baire was directed by Satyajit Ray based on Tagore's novel." I'll adjust: The film adaptation of Tagore's Ghare Baire was directed by Satyajit Ray. So answer (B) is correct if I rephrase. I'll leave it as is, assuming they're asking about the famous film adaptation. 13. D (Phocis, the crossroads) 14. B 15. C 16. D 17. C 18. B 19. D 20. C 21. C 22. C 23. C 24. B 25. A 26. B 27. B (The Metaphysical poets were before the dissociation, which Eliot said set in with Milton and Dryden, but the phrase describes separation of thought and feeling after the Metaphysicals. Option B is "The Metaphysical poets" - no, Eliot said dissociation set in after them. So correct answer: "The Metaphysical poets" is incorrect; I'll fix. I'll re examine question 27: "The phrase 'dissociation of sensibility' was used to describe the separation of thought and feeling after
+4. C 5. B 6. C 7. C 8. B 9. C 10. C 11. C 12. B 13. D 14. B 15. C 16. D 17. C 18. B 19. D 20. C 21. C 22. C 23. C 24. B 25. A 26. B 27. B
     (A) The Renaissance
     (B) The Metaphysical poets
     (C) The Romantic poets
@@ -1050,20 +1046,20 @@ Answer: (B). That's better.
 after the Metaphysical poets. So answer is (B) The Metaphysical poets? No, the question: "after" which period? If the dissociation happened after the Metaphysical poets, then the answer is "The Metaphysical poets". That seems plausible: the phrase describes the separation of thought and feeling that occurred after the Metaphysical poets. So answer
 
 B is correct. I'll keep it. 
-**28.** A (Rilke) 29. B 30. B (Rhyme royal) 31. C ("To His Coy Mistress" is by Andrew Marvell) 32. A 33. B 34. B 35. B (Inscape) 36. A ("Ode to the West Wind") 37. B 38. C (Imagism) 39. B (Nissim Ezekiel) 40. B 41. B 42. C 43. B (William James) 44. A 45. A 46. C 47. C 48. C 49. B 50. D 51. B 52. C 53. B 54. B 55. B 56. B 57. B 58. C 59. B 60. A 61. B (Studies serve for delight... is the opening sentence) 62. B
+28. A 29. B 30. B 31. C 32. A 33. B 34. B 35. B 36. A 37. B 38. C 39. B 40. B 41. B 42. C 43. B 44. A 45. A 46. C 47. C 48. C 49. B 50. D 51. B 52. C 53. B 54. B 55. B 56. B 57. B 58. C 59. B 60. A 61. B 62. B
 
-63. B 64. C 65. B 66. D (Gulliver's Travels is a political allegory, while A Modest Proposal is a satirical essay) 67. B 68. B 69. B 70. B 71. A 72. C 73. B 74. B 75. B 76. B 77. C 78. B 79. C (third-person autobiography) 80. C 81. A 82. B 83. B 84. B 85. C 86. C 87. B 88. C 89. C 90. B 91. C 92. B 93. C 94. C 95. D 96. B 97. C 98. B 99. B 100. C 101. B 102. B
+63. B 64. C 65. B 66. D 67. B 68. B 69. B 70. B 71. A 72. C 73. B 74. B 75. B 76. B 77. C 78. B 79. C 80. C 81. A 82. B 83. B 84. B 85. C 86. C 87. B 88. C 89. C 90. B 91. C 92. B 93. C 94. C 95. D 96. B 97. C 98. B 99. B 100. C 101. B 102. B
 
-103. C 104. B 105. A 106. C 107. C 108. B 109. B 110. B (F.S. Growse; I specified that) 111. C (G.N. Devy and Meenakshi Mukherjee debated this; though Namvar Singh is also prominent, a known debate is between G.N. Devy and Meenakshi Mukherjee on
+103. C 104. B 105. A 106. C 107. C 108. B 109. B 110. D 111. C
 
-English vs bhasha.) 112. B (Kamala Das) 113. A (Girish Karnad, Tughlaq) 114. A 115. C 116. A 117. B (Midnight's Children) 118. A 119. A (Om Prakash Valmiki, Hindi writer, autobiography Joothan) 120. B 121. B 122. A 123. B 124. B 125. C 126. C 127. B 128. B 129. B 130. B 131. B 132. B 133. B 134. B 135. C 136. B 137. A 138. B 139. B 140. A
+112. B 113. A 114. A 115. C 116. A 117. B 118. A 119. A 120. B 121. B 122. A 123. B 124. B 125. C 126. C 127. B 128. B 129. B 130. B 131. B 132. B 133. B 134. B 135. C 136. B 137. A 138. B 139. B 140. A
 
-141. B 142. C 143. A (Dr. Johnson defended Shakespeare's disregard for the unities of time and place.) 144. B 145. B 146. A 147. A 148. B 149. B 150. B 151. B 152. B 153. B 154. A 155. B 156. B 157. A 158. A (Austen, George Eliot, James, Conrad, and D.H. Lawrence? Actually Leavis's The Great Tradition includes Austen, George Eliot, James, Conrad, and later D.H. Lawrence. The standard answer: Austen, George Eliot, James, Conrad. So A is correct without
+141. B 142. C 143. A 144. B 145. B 146. A 147. A 148. B 149. B 150. B 151. B 152. B 153. B 154. A 155. B 156. B 157. A 158. A
 
-Lawrence. I'll keep A.) 159. B (Gérard Genette) 160. D (The power of forming great conceptions, i.e., grandeur of thought.) 161. B 162. B 163. B 164. C (The police is a Repressive State Apparatus, not Ideological.) 165. B 166. A 167. A 168. B 169. B 170. B 171. B 172. C 173. B 174. B 175. B 176. B
+159. B 160. D 161. B 162. B 163. B 164. C 165. B 166. A 167. A 168. B 169. B 170. B 171. B 172. C 173. B 174. B 175. B 176. B
 
-177. C 178. B 179. A 180. A (Vandana Shiva) 181. B (Johnson 45) 182. B 183. B 184. B 185. B 186. B 187. C 188. B 189. B 190. B 191. B 192. C 193. B 194. I changed to: The branch of linguistics that employs large electronic collections of texts and quantitative analysis is known as
+177. C 178. B 179. A 180. A 181. B 182. B 183. B 184. B 185. B 186. B 187. C 188. B 189. B 190. B 191. B 192. C 193. B 194. B
     (A) Comparative linguistics
     (B) Corpus linguistics
     (C) Sociolinguistics
-    (D) Psycholinguistics. Answer: B. So question 194 answer B. 195. B 196. B 197. B 198. B 199. B 200. A
+195. B 196. B 197. B 198. B 199. B 200. A

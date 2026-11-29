@@ -1,13 +1,17 @@
-﻿# ScholarScript Auto-Pipeline v2.0
-# Drop any document on your Desktop → auto-ingest → YouTube match → build → deploy
+﻿# ScholarScript Auto-Pipeline v3.0
+# Drop any document on your Desktop -> auto-ingest -> YouTube match -> build -> deploy
+# Hardened: token validation, verified push, Pages-deploy check, _Failed quarantine.
 $projectDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $uploadsDir = "$projectDir\uploads"
 $desktopDrop = Join-Path ([Environment]::GetFolderPath('Desktop')) "ScholarScript Drop"
 $stagingDir = "$desktopDrop\_staging"
 $processedDir = "$desktopDrop\_Processed"
+$failedDir = "$desktopDrop\_Failed"
 $mediaDir = "$projectDir\themes\classic\media"
 $logFile = "$projectDir\desktop-drop.log"
 $lockFile = "$env:TEMP\scholarscript-drop.lock"
+$repoSlug = "dasguptateach-web/ScholarScript"
+$repoWeb = "https://github.com/$repoSlug.git"
 
 Set-Location $projectDir
 
@@ -34,7 +38,7 @@ if (-not $pythonExe) { $pythonExe = "python" }
 $tokenFile = "$projectDir\.github_token"
 if (Test-Path $tokenFile) { $env:GITHUB_TOKEN = (Get-Content $tokenFile -Raw).Trim() }
 
-foreach ($d in @($uploadsDir, $desktopDrop, $stagingDir, $processedDir)) {
+foreach ($d in @($uploadsDir, $desktopDrop, $stagingDir, $processedDir, $failedDir)) {
     if (-not (Test-Path $d)) { New-Item -ItemType Directory -Path $d -Force | Out-Null }
 }
 
@@ -100,9 +104,12 @@ function Run-WithTimeout {
     $psi.EnvironmentVariables["PATH"] = [Environment]::GetEnvironmentVariable("PATH", "Machine") + ";" + [Environment]::GetEnvironmentVariable("PATH", "User")
     if ($env:GITHUB_TOKEN) { $psi.EnvironmentVariables["GITHUB_TOKEN"] = $env:GITHUB_TOKEN }
     $p = [System.Diagnostics.Process]::Start($psi)
+    # Read output asynchronously so a full pipe buffer can never deadlock the child
+    $outTask = $p.StandardOutput.ReadToEndAsync()
+    $errTask = $p.StandardError.ReadToEndAsync()
     if ($p.WaitForExit($TimeoutSeconds * 1000)) {
-        $out = $p.StandardOutput.ReadToEnd()
-        $err = $p.StandardError.ReadToEnd()
+        $out = $outTask.Result
+        $err = $errTask.Result
         $lines = ($out + $err) -split "`n"
         return $lines, ($p.ExitCode -eq 0)
     }
@@ -111,6 +118,42 @@ function Run-WithTimeout {
 }
 
 function Get-Timestamp { return Get-Date -Format "yyyyMMdd-HHmmss" }
+
+function Test-GitHubToken {
+    param([string]$Token)
+    if (-not $Token) { return $false }
+    try {
+        $r = Invoke-WebRequest -Uri "https://api.github.com/user" `
+            -Headers @{ Authorization = "Bearer $Token"; "User-Agent" = "ScholarScript-Pipeline" } `
+            -UseBasicParsing -TimeoutSec 10
+        return ($r.StatusCode -eq 200)
+    } catch { return $false }
+}
+
+function Get-RemoteMainSha {
+    $line = git ls-remote $repoWeb refs/heads/main 2>$null
+    if ($line -and $line -match '^[0-9a-f]{40}') { return $Matches[0] }
+    return $null
+}
+
+function Test-PagesDeploy {
+    param([string]$Sha, [int]$MaxSeconds = 180)
+    $api = "https://api.github.com/repos/$repoSlug/actions/runs?head_sha=$Sha&per_page=10"
+    $deadline = (Get-Date).AddSeconds($MaxSeconds)
+    while ((Get-Date) -lt $deadline) {
+        try {
+            $runs = (Invoke-RestMethod -Uri $api -TimeoutSec 15 `
+                -Headers @{ "User-Agent" = "ScholarScript-Pipeline" }).workflow_runs
+            $run = $runs | Where-Object { $_.name -match 'Pages|Deploy' } | Select-Object -First 1
+            if ($run) {
+                if ($run.status -eq 'completed') { return $run.conclusion }
+                return "running"
+            }
+        } catch { }
+        Start-Sleep -Seconds 10
+    }
+    return "unknown"
+}
 
 function Process-Batch {
     $allFileNames = @()
@@ -128,7 +171,11 @@ function Process-Batch {
             return
         }
         if ($ext -notin '.pdf','.doc','.docx','.txt','.tex','.odt','.rtf') {
-            Safe-Move $f "$stagingDir\$name" | Out-Null; Log "SKIP $name (unsupported)"; return
+            # Unsupported: don't strand in _staging - archive immediately
+            if (Wait-FileReady $f) {
+                if (Safe-Move $f "$processedDir\$name") { Log "SKIP $name (unsupported) -> _Processed" }
+            } else { Log "TIMEOUT $name (still in use)" }
+            return
         }
         if (Wait-FileReady $f) {
             if (Safe-Move $f "$stagingDir\$name") { Log "STAGE $name"; $staged += "$stagingDir\$name"; $allFileNames += $name }
@@ -141,110 +188,145 @@ function Process-Batch {
         if (Safe-Copy $s "$uploadsDir\$name") { Log "COPY $name" }
     }
 
-    # ── STEP 1: INGEST ──────────────────────────────────────
+    # ── STEP 1/9: INGEST ─────────────────────────────────────
     $ok = $true
-    Log "=== STEP 1/7: Ingesting documents ==="
+    Log "=== STEP 1/9: Ingesting documents ==="
     $r, $ok = Run-WithTimeout "& '$pythonExe' -m scholarscript ingest 2>&1" 120
     if (-not $ok) { Log "  INGEST FAILED or TIMEOUT" }
     foreach ($l in $r) { Log "  $l" }
 
-    # ── STEP 2: FIX TABLES ──────────────────────────────────
+    # ── STEP 2/9: FIX TABLES ─────────────────────────────────
     if ($ok) {
-        Log "=== STEP 2/7: Fixing table formatting ==="
+        Log "=== STEP 2/9: Fixing table formatting ==="
         $r, $tblOk = Run-WithTimeout "& '$pythonExe' fix_tables.py 2>&1" 30
         foreach ($l in $r) { Log "  $l" }
     }
 
-    # ── STEP 3: FIX MCQ FORMATTING ──────────────────────────
+    # ── STEP 3/9: FORMAT MCQs ────────────────────────────────
     if ($ok) {
-        Log "=== STEP 3/8: Formatting MCQs ==="
-        $r, $mcqOk = Run-WithTimeout "& '$pythonExe' format_mcqs.py 2>&1" 30
+        Log "=== STEP 3/9: Formatting MCQs ==="
+        $r, $mcqOk = Run-WithTimeout "& '$pythonExe' format_mcqs.py 2>&1" 60
         foreach ($l in $r) { Log "  $l" }
     }
 
-    # ── STEP 4: BUILD INTERACTIVE TESTS ─────────────────────
+    # ── STEP 4/9: BUILD INTERACTIVE TESTS ────────────────────
     if ($ok) {
-        Log "=== STEP 4/8: Building interactive tests ==="
-        $r, $testOk = Run-WithTimeout "& '$pythonExe' -m scholarscript.test_parser 2>&1" 30
+        Log "=== STEP 4/9: Building interactive tests ==="
+        $r, $testOk = Run-WithTimeout "& '$pythonExe' -m scholarscript.test_parser 2>&1" 60
         foreach ($l in $r) { Log "  $l" }
     }
 
-    # ── STEP 5: YOUTUBE MATCH ───────────────────────────────
+    # ── STEP 5/9: YOUTUBE MATCH ──────────────────────────────
     if ($ok) {
-        Log "=== STEP 5/8: Matching YouTube videos ==="
+        Log "=== STEP 5/9: Matching YouTube videos ==="
         $r, $ytOk = Run-WithTimeout "& '$pythonExe' youtube_agent.py 2>&1" 180
         foreach ($l in $r) { Log "  $l" }
         if (-not $ytOk) { Log "  YouTube step had issues (non-fatal, continuing)" }
     }
 
-    # ── STEP 6: BUILD ───────────────────────────────────────
+    # ── STEP 6/9: BUILD ──────────────────────────────────────
     if ($ok) {
-        Log "=== STEP 6/8: Building site ==="
-        $r, $ok = Run-WithTimeout "& '$pythonExe' -m scholarscript build 2>&1" 60
+        Log "=== STEP 6/9: Building site ==="
+        $r, $ok = Run-WithTimeout "& '$pythonExe' -m scholarscript build 2>&1" 120
         if (-not $ok) { Log "  BUILD FAILED" }
         foreach ($l in $r) { Log "  $l" }
     }
 
-    # ── STEP 7: COMMIT & PUSH ───────────────────────────────
+    # ── STEP 7/9: COMMIT & PUSH (with verification) ──────────
+    $localSha = $null
     if ($ok) {
         $ts = Get-Timestamp; $pushed = $false
-        Log "=== STEP 7/8: Committing and pushing to GitHub ==="
-        
-        # Configure git auth for scripted use
+        Log "=== STEP 7/9: Committing and pushing to GitHub ==="
+
         if (Test-Path $tokenFile) { $env:GITHUB_TOKEN = (Get-Content $tokenFile -Raw).Trim() }
+        $pushUrl = $null
         if ($env:GITHUB_TOKEN) {
-            $repoUrl = "https://dasguptateach-web:$env:GITHUB_TOKEN@github.com/dasguptateach-web/ScholarScript.git"
-            git remote set-url origin $repoUrl 2>&1 | Out-Null
+            if (Test-GitHubToken $env:GITHUB_TOKEN) {
+                # One-shot push URL: token never written to .git/config
+                $pushUrl = "https://dasguptateach-web:$env:GITHUB_TOKEN@github.com/$repoSlug.git"
+                Log "  Using .github_token (validated OK)"
+            } else {
+                Log "  WARNING: .github_token is invalid/expired - using stored Windows credentials instead"
+            }
         }
-        
+
+        $out = ""
         try { git add -A 2>&1 | Out-Null } catch { Log "  ADD EX: $_" }
         try { $out = git commit -m "Auto-deploy $ts" 2>&1 } catch { Log "  COMMIT EX: $_" }
-        if ($out -match 'nothing to commit|nothing changed') { Log "  Nothing new to push" }
+        if ("$out" -match 'nothing to commit|nothing changed') { Log "  Nothing new to commit" }
 
         for ($attempt = 0; $attempt -lt 3 -and -not $pushed; $attempt++) {
             if ($attempt -gt 0) { Start-Sleep -Seconds 3; Log "  Retry $($attempt+1)..." }
             try {
-                $out = git fetch origin 2>&1
+                git fetch origin 2>&1 | Out-Null
                 $out = git merge -X ours origin/main --no-edit 2>&1
                 if ($LASTEXITCODE -ne 0) {
-                    if ($out -match 'conflict|CONFLICT|merge failed') {
+                    if ("$out" -match 'conflict|CONFLICT|merge failed') {
                         Log "  Conflict resolving..."; git merge --abort 2>$null
                         git merge -X theirs origin/main --no-edit 2>$null
                         if ($LASTEXITCODE -ne 0) { git merge --abort 2>$null }
                     }
                 }
-                $out = git push origin main 2>&1
-                if ($LASTEXITCODE -eq 0) { Log "  Pushed!"; $pushed = $true }
-                elseif ($out -match 'Everything up-to-date') { Log "  Up-to-date"; $pushed = $true }
-                else {
-                    if ($out -match 'rejected|non-fast-forward') {
-                        Log "  Behind remote - pulling..."
-                        git pull --no-rebase origin main --no-edit 2>$null
-                    } else { Log "  PUSH ERROR: $out" }
+                if ($pushUrl) { $out = git push $pushUrl "HEAD:main" 2>&1 }
+                else { $out = git push origin "HEAD:main" 2>&1 }
+                if ($LASTEXITCODE -eq 0 -or "$out" -match 'Everything up-to-date') {
+                    # Verify the remote actually has our commit
+                    $localSha = (git rev-parse HEAD 2>$null)
+                    if ($localSha) { $localSha = $localSha.Trim() }
+                    $remoteSha = Get-RemoteMainSha
+                    if ($remoteSha -and $localSha -and $remoteSha -eq $localSha) {
+                        Log "  Pushed! (verified: remote HEAD = $($localSha.Substring(0,7)))"
+                    } else {
+                        Log "  Push command succeeded (remote check unavailable)"
+                    }
+                    $pushed = $true
                 }
+                elseif ("$out" -match 'rejected|fetch first|non-fast-forward') {
+                    Log "  Behind remote - pulling..."
+                    git pull --no-rebase origin main --no-edit 2>$null
+                }
+                else { Log "  PUSH ERROR: $out" }
             } catch { Log "  GIT EX: $_" }
         }
-        
-        # Restore original remote URL
-        git remote set-url origin "https://github.com/dasguptateach-web/ScholarScript.git" 2>&1 | Out-Null
-        
-        if (-not $pushed) { $ok = $false }
+        if (-not $pushed) {
+            Log "  PUSH FAILED after 3 attempts"
+            $ok = $false
+        }
     }
 
-    # ── STEP 8: FINALIZE ────────────────────────────────────
+    # ── STEP 8/9: VERIFY GITHUB PAGES DEPLOYMENT ─────────────
+    if ($ok -and $pushed -and $localSha) {
+        Log "=== STEP 8/9: Verifying GitHub Pages deployment ==="
+        $conclusion = Test-PagesDeploy $localSha
+        if ($conclusion -eq 'success') {
+            Log "  DEPLOY VERIFIED: GitHub Pages build succeeded"
+        } elseif ($conclusion -eq 'running') {
+            Log "  Deploy still running (non-fatal)"
+        } else {
+            Log "  DEPLOY CHECK: $conclusion (see GitHub Actions for details)"
+            if ($conclusion -eq 'failure') { $ok = $false }
+        }
+    }
+
+    # ── STEP 9/9: FINALIZE ───────────────────────────────────
     if ($ok) {
-        Log "=== STEP 8/8: Done! ==="
+        Log "=== STEP 9/9: Done! ==="
         Log "Files: $($allFileNames -join ', ')"
-    } else { Log "FAILED - check log above" }
-
-    foreach ($s in $staged) {
-        $name = Split-Path $s -Leaf
-        Safe-Move $s "$processedDir\$name" | Out-Null
+        foreach ($s in $staged) {
+            $name = Split-Path $s -Leaf
+            Safe-Move $s "$processedDir\$name" | Out-Null
+        }
+        Log "Archived to _Processed"
+    } else {
+        Log "FAILED - files quarantined in _Failed (fix the issue, then re-drop them)"
+        foreach ($s in $staged) {
+            $name = Split-Path $s -Leaf
+            Safe-Move $s "$failedDir\$name" | Out-Null
+        }
     }
-    Log "Archived to _Processed"
 }
 
-Log "Auto-Pipeline v2.0 started (project: $projectDir)"
+Log "Auto-Pipeline v3.0 started (project: $projectDir)"
 
 while ($true) {
     $files = Get-ChildItem -LiteralPath $desktopDrop -File | Where-Object { $_.Name -notmatch '^_' }

@@ -111,14 +111,14 @@ After returning from Brobdingnag: "I looked down upon the servants and my own co
 
 ## 7. Exam Preparation: Possible Questions and Answer Structures
 
-Question 1: Discuss Gulliver's Travels Books I and II as political satire.
-Structure: Introduction (Swift's political context); Lilliput satire (Emperor, Flimnap, rope-dancing, Big-Endian/Little-Endian schism); Brobdingnag moral-political satire (King's interrogation, gunpowder); satiric techniques (scale, language, inventories); conclusion on timelessness.
+Question 1: Discuss Gulliver's Travels Books I and II as political satire.
+Structure: Introduction (Swift's political context); Lilliput satire (Emperor, Flimnap, rope-dancing, Big-Endian/Little-Endian schism); Brobdingnag moral-political satire (King's interrogation, gunpowder); satiric techniques (scale, language, inventories); conclusion on timelessness.
 
 Question 2: Analyse Gulliver's character development in the first two voyages.
-Structure: Gulliver as practical narrator; in Lilliput: moral scruples but patriotic pride intact; in Brobdingnag: humiliation, shattered self-image, King's verdict; his blindness to his own satire; conclusion on unreliability.
+Structure: Gulliver as practical narrator; in Lilliput: moral scruples but patriotic pride intact; in Brobdingnag: humiliation, shattered self-image, King's verdict; his blindness to his own satire; conclusion on unreliability.
 
 Question 3: Compare and contrast the use of size and perspective in Lilliput and Brobdingnag.
-Structure: Lilliput: giant perspective, power, pride; Brobdingnag: miniature perspective, fragility, disgust; political, moral, bodily implications; relativity theme; conclusion on human vanity.
+Structure: Lilliput: giant perspective, power, pride; Brobdingnag: miniature perspective, fragility, disgust; political, moral, bodily implications; relativity theme; conclusion on human vanity.
 
 ## Short Notes:
 
@@ -135,7 +135,7 @@ Structure: Lilliput: giant perspective, power, pride; Brobdingnag: miniature pe
 ## THREE HIGH-SCORING ESSAY-TYPE QUESTIONS WITH ANSWERS
 
 Question 1:
-Analyse Swift's use of political satire in Book I of Gulliver's Travels, focusing on the Lilliputian court, the Big-Endian/Little-Endian dispute, and Gulliver's impeachment. How far does this miniature world reflect the political and religious conflicts of early eighteenth-century England?
+Analyse Swift's use of political satire in Book I of Gulliver's Travels, focusing on the Lilliputian court, the Big-Endian/Little-Endian dispute, and Gulliver's impeachment. How far does this miniature world reflect the political and religious conflicts of early eighteenth-century England?
 
 ## Answer:
 
@@ -156,7 +156,7 @@ Here Swift ridicules the Catholic-Protestant schism over transubstantiation, red
 The impeachment of Gulliver completes the satirical portrait of a corrupt state. After Gulliver heroically extinguishes the palace fire by urinating on it, the Empress, mortified by the indignity, becomes his implacable enemy. The articles of impeachment charge him with "high treason" for, among other things, "open breach of the said law, under colour of extinguishing the fire... did make water within the precincts of the said royal palace." The penalty proposed--blinding--is presented as an act of mercy, since outright execution might provoke resistance. In this darkly comic episode, Swift illustrates how court intrigue, female prudery, and ministerial jealousy swiftly transform a national saviour into a condemned criminal. The episode mirrors the precariousness of political favour in the age of George I, where yesterday's hero could find himself in the Tower tomorrow. By compressing European realpolitik into the dimensions of a toy kingdom, Swift lets his reader see that the machinations of the mighty are, in truth, a Lilliputian dance, no less ridiculous for being lethal.
 
 Question 2:
-Examine the theme of perspective and the relativity of human importance in Gulliver's Travels, Books I and II. How does Swift manipulate physical scale to expose the moral and physical frailties of mankind?
+Examine the theme of perspective and the relativity of human importance in Gulliver's Travels, Books I and II. How does Swift manipulate physical scale to expose the moral and physical frailties of mankind?
 
 ## Answer:
 

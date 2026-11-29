@@ -49,21 +49,21 @@ Candidates are required to answer in their own words. Figures in the margin indi
 
 ## 3. Answer any one of the following questions (with internal choice):15×1=15
 
-(a) Critically examine the title of R. K. Narayan’s The Guide and its multiple meanings in the context of Raju’s journey from tourist guide to spiritual guide.
+(a) Critically examine the title of R. K. Narayan’s The Guide and its multiple meanings in the context of Raju’s journey from tourist guide to spiritual guide.
 OR
-(b) Analyze the role of Rosie/Nalini in Raju’s transformation and downfall in The Guide.
+(b) Analyze the role of Rosie/Nalini in Raju’s transformation and downfall in The Guide.
 
 ## 4. Answer any one of the following questions (with internal choice):15×1=15
 
-(a) How does R. K. Narayan use the motif of performance and deception to structure the narrative of The Guide? Discuss with reference to Raju’s multiple roles.
+(a) How does R. K. Narayan use the motif of performance and deception to structure the narrative of The Guide? Discuss with reference to Raju’s multiple roles.
 OR
-(b) Comment on the significance of the ending of The Guide. Does Raju achieve redemption, or is his death an elaborate hoax?
+(b) Comment on the significance of the ending of The Guide. Does Raju achieve redemption, or is his death an elaborate hoax?
 
 ## 5. Answer any one of the following questions (with internal choice):15×1=15
 
-(a) Discuss The Guide as a novel that critiques the thin line between the sacred and the profane, the genuine and the fraudulent in Indian society.
+(a) Discuss The Guide as a novel that critiques the thin line between the sacred and the profane, the genuine and the fraudulent in Indian society.
 OR
-(b) Examine the narrative technique in The Guide, focusing on the use of flashback and the dual timeline.
+(b) Examine the narrative technique in The Guide, focusing on the use of flashback and the dual timeline.
 
 ## Module V: Short Stories
 

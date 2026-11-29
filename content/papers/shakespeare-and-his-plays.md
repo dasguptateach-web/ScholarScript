@@ -19,7 +19,7 @@ The chronology of Shakespeare's plays remains a matter of some scholarly debate.
 
 Further complicating the matter is the fact that many of Shakespeare's plays exist in multiple editions, making it even more difficult to determine when the authoritative versions were completed. For example, there are several surviving versions of "Hamlet," three of which were printed in the First Quarto, Second Quarto, and First Folio, respectively. The version printed in the Second Quarto is the longest version of "Hamlet," though it does not include over 50 lines that appear in the First Folio version. Modern scholarly editions of the play contain material from multiple sources.
 
-The exact order of the composition and performances of Shakespeare's plays is difficult to prove--and therefore often disputed. The dates listed below are approximate and are based on the general consensus of when the plays were first performed:
+The exact order of the composition and performances of Shakespeare's plays is difficult to prove--and therefore often disputed. The dates listed below are approximate and are based on the general consensus of when the plays were first performed:
 
 "Henry VI Part I" (1589-1590)
 
@@ -43,7 +43,7 @@ The exact order of the composition and performances of Shakespeare's plays is�
 
 "Richard II" (1595-1596)
 
-"A Midsummer Night's Dream" (1595-1596)
+"A Midsummer Night's Dream" (1595-1596)
 
 "King John" (1596-1597)
 
@@ -99,9 +99,9 @@ The exact order of the composition and performances of Shakespeare's plays is�
 
 Authorship Controversy
 
-Another controversial question regarding Shakespeare's bibliography is whether the Bard actually authored all of the plays assigned to his name. In the 19th century, a number of literary historians popularized the so-called anti-Stratfordian theory, which held that Shakespeare's plays were actually the work of Francis Bacon, Christopher Marlowe, or possibly a group of playwrights. Subsequent scholars, however, have dismissed this theory, and the current consensus is that Shakespeare--the man born in Stratford-upon-Avon in 1564--did in fact write all of the plays that bear his name.
+Another controversial question regarding Shakespeare's bibliography is whether the Bard actually authored all of the plays assigned to his name. In the 19th century, a number of literary historians popularized the so-called anti-Stratfordian theory, which held that Shakespeare's plays were actually the work of Francis Bacon, Christopher Marlowe, or possibly a group of playwrights. Subsequent scholars, however, have dismissed this theory, and the current consensus is that Shakespeare--the man born in Stratford-upon-Avon in 1564--did in fact write all of the plays that bear his name.
 
-Nevertheless, there is strong evidence that some of Shakespeare's plays were collaborations. In 2016, a group of scholars performed an analysis of all three parts of "Henry VI" and came to the conclusion that the play includes the work of Christopher Marlowe. Future editions of the play published by Oxford University Press will credit Marlowe as co-author.
+Nevertheless, there is strong evidence that some of Shakespeare's plays were collaborations. In 2016, a group of scholars performed an analysis of all three parts of "Henry VI" and came to the conclusion that the play includes the work of Christopher Marlowe. Future editions of the play published by Oxford University Press will credit Marlowe as co-author.
 
 Another play, "The Two Noble Kinsmen," was co-written with John Fletcher, who also worked with Shakespeare on the lost play "Cardenio." Some scholars believe that Shakespeare may have also collaborated with George Peele, an English dramatist and poet; George Wilkins, an English dramatist and inn-keeper; and Thomas Middleton, a successful author of numerous stage works, including comedies, tragedies, and pageants.
 
