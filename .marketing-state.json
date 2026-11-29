@@ -2339,6 +2339,32 @@
         "mastodon": false,
         "linkedin": false
       }
+    },
+    "9a80c42da34217730bece06e902d44c2": {
+      "title": "UGC NET English Paper 2: Model Question Paper \u2013 Poetry (December 2026)",
+      "slug": "ugc-net",
+      "type": "creative-writing",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T18:27:00.418949+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
+    },
+    "f4a0b684b068f08d0943e5c620b5475d": {
+      "title": "UGC NET English Paper 2: Model Question Paper \u2013 Poetry (December 2026)",
+      "slug": "ugc-net-english-paper-2-model-question-paper-poetry-december-2026",
+      "type": "test",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T18:27:00.766968+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
     }
   },
   "indexed": {}
