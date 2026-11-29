@@ -2274,6 +2274,71 @@
         "mastodon": false,
         "linkedin": false
       }
+    },
+    "d324b7a6ec8e7536764a3a2baab213a8": {
+      "title": "Tonight I Can Write",
+      "slug": "tonight-i-can-write",
+      "type": "video",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T17:56:45.905710+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
+    },
+    "25545c4155d242e98fc8cbc74e54462a": {
+      "title": "The Postcolonial Gaze in Wide Sargasso Sea",
+      "slug": "the-postcolonial-gaze-in-wide-sargasso-sea",
+      "type": "video",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T17:56:46.603235+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
+    },
+    "d42ae1a671aa86d9a85b909a3c274d2b": {
+      "title": "The Girl Who Can",
+      "slug": "the-girl-who-can",
+      "type": "video",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T17:56:47.300227+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
+    },
+    "859e082d098fca92bebe3ff3c917768d": {
+      "title": "Study Guide: Toba Tek Singh by Gulzar (trans. Anisur Rahman)",
+      "slug": "study-guide-toba-tek-singh-by-gulzar-trans-anisur-rahman",
+      "type": "video",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T17:56:48.120229+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
+    },
+    "57076aea58921672cc8d1be4f4527b69": {
+      "title": "Study Guide Robert Browning, \u201cMy Last Duchess\u201d",
+      "slug": "study-guide-robert-browning-my-last-duchess",
+      "type": "video",
+      "date": "2026-11-29",
+      "posted_at": "2026-11-29T17:56:48.783109+00:00",
+      "results": {
+        "bluesky": true,
+        "twitter": false,
+        "mastodon": false,
+        "linkedin": false
+      }
     }
   },
   "indexed": {}
