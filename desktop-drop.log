@@ -790,3 +790,89 @@
 [2026-09-26 15:44:38]   Output: C:\Users\81\ScholarScript\public
 [2026-09-26 15:44:38]   
 [2026-09-26 15:44:38] === STEP 7/8: Committing and pushing to GitHub ===
+[2026-09-26 15:44:43]   Pushed!
+[2026-09-26 15:44:43] === STEP 8/8: Done! ===
+[2026-09-26 15:44:43] Files: Study Guide Robert Browning, “My Last Duchess”.pdf
+[2026-09-26 15:44:43] Archived to _Processed
+[2026-09-27 09:45:26] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-09-27 10:39:22] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-09-28 17:38:52] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-02 09:05:59] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-03 18:32:18] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-05 17:29:40] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-05 22:52:24] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-07 17:43:30] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-07 22:19:56] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-08 11:59:44] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-09 11:09:49] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-09 14:23:13] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-09 17:55:20] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-12 20:38:57] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-13 18:45:14] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-13 22:30:47] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-26 17:44:18] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-10-31 19:03:02] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-01 09:37:50] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-01 10:50:25] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-01 11:17:22] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-02 17:47:59] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-02 20:20:25] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-02 22:25:49] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-02 22:58:04] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-06 09:24:09] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-12 10:26:11] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-12 10:31:03] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-12 14:07:05] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-15 09:49:35] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-15 10:17:57] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-15 11:04:56] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-16 18:45:01] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-18 17:57:17] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-22 18:42:29] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-22 21:35:35] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-23 09:18:18] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-23 10:07:42] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-23 18:29:23] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-25 19:55:59] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-27 09:05:49] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-28 18:55:49] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-28 19:29:19] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-29 09:46:19] Auto-Pipeline v2.0 started (project: C:\Users\81\ScholarScript)
+[2026-11-29 10:41:26] STAGE UGC NET.docx
+[2026-11-29 10:41:26] COPY UGC NET.docx
+[2026-11-29 10:41:26] === STEP 1/7: Ingesting documents ===
+[2026-11-29 10:41:49]   Checking uploads folder...
+[2026-11-29 10:41:49]   Processed 1 file(s):
+[2026-11-29 10:41:49]     Success: 1
+[2026-11-29 10:41:49]     Errors:  0
+[2026-11-29 10:41:49]     [OK] UGC NET.docx -> C:\Users\81\ScholarScript\content\creative-writing\ugc-net.md (creative-writing)
+[2026-11-29 10:41:49]   
+[2026-11-29 10:41:49]   Run 'scholarscript build' to rebuild the site.
+[2026-11-29 10:41:49]   
+[2026-11-29 10:41:49] === STEP 2/7: Fixing table formatting ===
+[2026-11-29 10:41:50]     [FIXED] ugc-net.md
+[2026-11-29 10:41:50]   
+[2026-11-29 10:41:50] === STEP 3/8: Formatting MCQs ===
+[2026-11-29 10:41:50]     [FIXED] ugc-net-english-paper-2-most-probable-question-paper-set-2.md
+[2026-11-29 10:41:50]   
+[2026-11-29 10:41:50] === STEP 4/8: Building interactive tests ===
+[2026-11-29 10:41:51]     [TEST] 200-question-ugc-net-english-paper-2-model-test.md -> data/tests/200-question-ugc-net-english-paper-2-model-test.json
+[2026-11-29 10:41:51]     [TEST] contemporary-indian-writing-in-english-mcq-test.md -> data/tests/contemporary-indian-writing-in-english-mcq-test.json
+[2026-11-29 10:41:51]     [TEST] macbeth-mcq-test.md -> data/tests/macbeth-mcq-test.json
+[2026-11-29 10:41:51]     [TEST] ugc-net-english-paper-2-most-probable-question-paper-december-2026.md -> data/tests/ugc-net-english-paper-2-most-probable-question-paper-december-2026.json
+[2026-11-29 10:41:51]     [TEST] ugc-net-english-paper-2-most-probable-question-paper-set-2.md -> data/tests/ugc-net-english-paper-2-most-probable-question-paper-set-2.json
+[2026-11-29 10:41:51]     [TEST] ugc-net-english-practice-test-contemporay-indian-writing-in-english-mcq-test.md -> data/tests/ugc-net-english-practice-test-contemporary-indian-writing-in-english.json
+[2026-11-29 10:41:51]     Created 6 test(s)
+[2026-11-29 10:41:51]   
+[2026-11-29 10:41:51] === STEP 5/8: Matching YouTube videos ===
+[2026-11-29 10:42:21]   Found 53 papers
+[2026-11-29 10:42:21]   
+[2026-11-29 10:42:21]   
+[2026-11-29 10:42:21]   Done! Created: 0, Skipped: 44, Failed: 9
+[2026-11-29 10:42:21]   
+[2026-11-29 10:42:21] === STEP 6/8: Building site ===
+[2026-11-29 10:42:25]   Building site...
+[2026-11-29 10:42:25]   Built 112 items in 1.84s
+[2026-11-29 10:42:25]   Output: C:\Users\81\ScholarScript\public
+[2026-11-29 10:42:25]   
+[2026-11-29 10:42:25] === STEP 7/8: Committing and pushing to GitHub ===

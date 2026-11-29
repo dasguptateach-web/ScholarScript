@@ -8,7 +8,7 @@
   "questions": [
     {
       "id": 1,
-      "question": "In Doctor Faustus, the Good Angel and the Evil Angel primarily function as:",
+      "question": "In Doctor Faustus, the Good Angel and the Evil Angel primarily function as",
       "options": [
         "Comic relief characters",
         "Allegorical representations of Faustus's internal conflict",
@@ -30,9 +30,9 @@
     },
     {
       "id": 3,
-      "question": "Assertion (A): The \"University Wits\" were a group of Elizabethan playwrights who paved the way for Shakespeare.\nReason (R): They were educated at Oxford or Cambridge and wrote for the public stage.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": The \"University Wits\" were a group of Elizabethan playwrights who paved the way for Shakespeare.\nReason (R): They were educated at Oxford or Cambridge and wrote for the public stage.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -41,7 +41,7 @@
     },
     {
       "id": 4,
-      "question": "Match the following plays with their authors:\nList I: I. The Spanish Tragedy, II. The Duchess of Malfi, III. The Alchemist, IV. She Stoops to Conquer\nList II: 1. John Webster, 2. Thomas Kyd, 3. Ben Jonson, 4. Oliver Goldsmith\n\nChoose the correct option:",
+      "question": "Match the following plays with their authors:\nList I: I. The Spanish Tragedy, II. The Duchess of Malfi, III. The Alchemist, IV. She Stoops to Conquer\nList II: 1. John Webster, 2. Thomas Kyd, 3. Ben Jonson, 4. Oliver Goldsmith\n\nChoose the correct option",
       "options": [
         "I-2, II-1, III-3, IV-4",
         "I-1, II-2, III-4, IV-3",
@@ -52,7 +52,7 @@
     },
     {
       "id": 5,
-      "question": "In The Pilgrim's Progress, the protagonist Christian's journey represents:",
+      "question": "In The Pilgrim's Progress, the protagonist Christian's journey represents",
       "options": [
         "A historical account of the Crusades",
         "An allegory of the Christian life from sin to salvation",
@@ -63,7 +63,7 @@
     },
     {
       "id": 6,
-      "question": "\"Meta-physical poetry\" is characterized by:",
+      "question": "\"Meta-physical poetry\" is characterized by",
       "options": [
         "Simple, pastoral imagery",
         "Elaborate conceits and intellectual wit",
@@ -74,7 +74,7 @@
     },
     {
       "id": 7,
-      "question": "In Paradise Lost, Milton's stated purpose is to:",
+      "question": "In Paradise Lost, Milton's stated purpose is to",
       "options": [
         "Justify the ways of God to men",
         "Celebrate the monarchy",
@@ -85,9 +85,9 @@
     },
     {
       "id": 8,
-      "question": "Assertion (A): Wordsworth's \"Tintern Abbey\" emphasizes the importance of nature and memory.\nReason (R): The poem was written during the Romantic period, which valued emotion and individual experience.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Wordsworth's \"Tintern Abbey\" emphasizes the importance of nature and memory.\nReason (R): The poem was written during the Romantic period, which valued emotion and individual experience.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -107,7 +107,7 @@
     },
     {
       "id": 10,
-      "question": "The term \"negative capability\" was coined by:",
+      "question": "The term \"negative capability\" was coined by",
       "options": [
         "P.B. Shelley",
         "John Keats",
@@ -129,7 +129,7 @@
     },
     {
       "id": 12,
-      "question": "In Wuthering Heights, the narration is primarily mediated through:",
+      "question": "In Wuthering Heights, the narration is primarily mediated through",
       "options": [
         "Nelly Dean and Mr. Lockwood",
         "Heathcliff and Catherine",
@@ -140,9 +140,9 @@
     },
     {
       "id": 13,
-      "question": "Assertion (A): In Jane Eyre, the character Bertha Mason represents the repressed and colonial \"other.\"\nReason (R): Bertha is a Creole woman from the West Indies, and her madness is linked to her colonial origins.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": In Jane Eyre, the character Bertha Mason represents the repressed and colonial \"other.\"\nReason (R): Bertha is a Creole woman from the West Indies, and her madness is linked to her colonial origins.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -151,7 +151,7 @@
     },
     {
       "id": 14,
-      "question": "Match the following novels with their authors:\nList I: I. Heart of Darkness, II. To the Lighthouse, III. The Great Gatsby, IV. Things Fall Apart\nList II: 1. Virginia Woolf, 2. Joseph Conrad, 3. F. Scott Fitzgerald, 4. Chinua Achebe\n\nChoose the correct option:",
+      "question": "Match the following novels with their authors:\nList I: I. Heart of Darkness, II. To the Lighthouse, III. The Great Gatsby, IV. Things Fall Apart\nList II: 1. Virginia Woolf, 2. Joseph Conrad, 3. F. Scott Fitzgerald, 4. Chinua Achebe\n\nChoose the correct option",
       "options": [
         "I-2, II-1, III-3, IV-4",
         "I-1, II-2, III-4, IV-3",
@@ -162,7 +162,7 @@
     },
     {
       "id": 15,
-      "question": "In The God of Small Things, Arundhati Roy explores the theme of:",
+      "question": "In The God of Small Things, Arundhati Roy explores the theme of",
       "options": [
         "Globalization",
         "The \"Love Laws\" and social hierarchies",
@@ -173,7 +173,7 @@
     },
     {
       "id": 16,
-      "question": "In his essay \"The Function of Criticism at the Present Time,\" Matthew Arnold argues that the primary role of criticism is:",
+      "question": "In his essay \"The Function of Criticism at the Present Time,\" Matthew Arnold argues that the primary role of criticism is",
       "options": [
         "To propagate political revolution",
         "To see the object as in itself it really is",
@@ -184,7 +184,7 @@
     },
     {
       "id": 17,
-      "question": "\"A Room of One's Own\" by Virginia Woolf is an extended essay on:",
+      "question": "\"A Room of One's Own\" by Virginia Woolf is an extended essay on",
       "options": [
         "The history of architecture",
         "Women and fiction",
@@ -195,9 +195,9 @@
     },
     {
       "id": 18,
-      "question": "Assertion (A): George Orwell's *1984* introduces the concept of Newspeak.\nReason (R): Newspeak is a controlled language designed to limit freedom of thought.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": George Orwell's *1984* introduces the concept of Newspeak.\nReason (R): Newspeak is a controlled language designed to limit freedom of thought.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -217,7 +217,7 @@
     },
     {
       "id": 20,
-      "question": "In The Archetypes of Literature, Northrop Frye proposes a theory of criticism that is:",
+      "question": "In The Archetypes of Literature, Northrop Frye proposes a theory of criticism that is",
       "options": [
         "Marxist",
         "Psychoanalytic",
@@ -228,7 +228,7 @@
     },
     {
       "id": 21,
-      "question": "In linguistics, \"morphology\" is the study of:",
+      "question": "In linguistics, \"morphology\" is the study of",
       "options": [
         "Speech sounds",
         "Word formation and structure",
@@ -239,7 +239,7 @@
     },
     {
       "id": 22,
-      "question": "The term \"phoneme\" refers to:",
+      "question": "The term \"phoneme\" refers to",
       "options": [
         "The smallest unit of meaning",
         "The smallest distinctive unit of sound",
@@ -250,9 +250,9 @@
     },
     {
       "id": 23,
-      "question": "Assertion (A): Noam Chomsky's theory of \"Universal Grammar\" suggests that the ability to acquire language is innate to humans.\nReason (R): All human languages share a common underlying structure.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Noam Chomsky's theory of \"Universal Grammar\" suggests that the ability to acquire language is innate to humans.\nReason (R): All human languages share a common underlying structure.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -261,7 +261,7 @@
     },
     {
       "id": 24,
-      "question": "\"ELT\" stands for:",
+      "question": "\"ELT\" stands for",
       "options": [
         "English Literary Theory",
         "English Language Teaching",
@@ -272,7 +272,7 @@
     },
     {
       "id": 25,
-      "question": "The \"Communicative Approach\" to language teaching emphasizes:",
+      "question": "The \"Communicative Approach\" to language teaching emphasizes",
       "options": [
         "Memorization of grammar rules",
         "Translation of literary texts",
@@ -283,7 +283,7 @@
     },
     {
       "id": 26,
-      "question": "Raja Rao's Kanthapura is a novel about:",
+      "question": "Raja Rao's Kanthapura is a novel about",
       "options": [
         "The partition of India",
         "The Indian freedom struggle through the lens of a village",
@@ -294,7 +294,7 @@
     },
     {
       "id": 27,
-      "question": "In Midnight's Children, Salman Rushdie uses the device of:",
+      "question": "In Midnight's Children, Salman Rushdie uses the device of",
       "options": [
         "Realism",
         "Magic Realism",
@@ -305,9 +305,9 @@
     },
     {
       "id": 28,
-      "question": "Assertion (A): Mulk Raj Anand's Untouchable deals with the life of a young sweeper boy, Bakha.\nReason (R): The novel is a critique of the caste system in India.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Mulk Raj Anand's Untouchable deals with the life of a young sweeper boy, Bakha.\nReason (R): The novel is a critique of the caste system in India.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -316,7 +316,7 @@
     },
     {
       "id": 29,
-      "question": "Match the following Indian English poets with their works:\nList I: I. Sarojini Naidu, II. Kamala Das, III. Nissim Ezekiel, IV. A.K. Ramanujan\nList II: 1. The Golden Threshold, 2. An Introduction, 3. Enterprise, 4. The Striders\n\nChoose the correct option:",
+      "question": "Match the following Indian English poets with their works:\nList I: I. Sarojini Naidu, II. Kamala Das, III. Nissim Ezekiel, IV. A.K. Ramanujan\nList II: 1. The Golden Threshold, 2. An Introduction, 3. Enterprise, 4. The Striders\n\nChoose the correct option",
       "options": [
         "I-1, II-2, III-3, IV-4",
         "I-2, II-1, III-4, IV-3",
@@ -327,7 +327,7 @@
     },
     {
       "id": 30,
-      "question": "The play Tughlaq by Girish Karnad is based on the life of:",
+      "question": "The play Tughlaq by Girish Karnad is based on the life of",
       "options": [
         "Akbar",
         "Muhammad bin Tughlaq",
@@ -349,7 +349,7 @@
     },
     {
       "id": 32,
-      "question": "The term \"hegemony\" as used in cultural studies was developed by:",
+      "question": "The term \"hegemony\" as used in cultural studies was developed by",
       "options": [
         "Louis Althusser",
         "Antonio Gramsci",
@@ -360,9 +360,9 @@
     },
     {
       "id": 33,
-      "question": "Assertion (A): Elaine Showalter's concept of \"gynocriticism\" focuses on the study of women writers and female literary traditions.\nReason (R): It aims to construct a female framework for the analysis of women's literature.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Elaine Showalter's concept of \"gynocriticism\" focuses on the study of women writers and female literary traditions.\nReason (R): It aims to construct a female framework for the analysis of women's literature.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -371,7 +371,7 @@
     },
     {
       "id": 34,
-      "question": "\"Panopticism,\" a concept by Michel Foucault, is related to:",
+      "question": "\"Panopticism,\" a concept by Michel Foucault, is related to",
       "options": [
         "The celebration of individual freedom",
         "Mechanisms of surveillance and discipline",
@@ -393,7 +393,7 @@
     },
     {
       "id": 36,
-      "question": "In \"The Death of the Author,\" Roland Barthes argues that:",
+      "question": "In \"The Death of the Author,\" Roland Barthes argues that",
       "options": [
         "The author's biography is essential for interpretation",
         "The text's unity lies in its origin, the author",
@@ -404,7 +404,7 @@
     },
     {
       "id": 37,
-      "question": "Julia Kristeva's concept of \"intertextuality\" implies that:",
+      "question": "Julia Kristeva's concept of \"intertextuality\" implies that",
       "options": [
         "A text has a single, fixed meaning",
         "Texts are closed systems",
@@ -415,9 +415,9 @@
     },
     {
       "id": 38,
-      "question": "Assertion (A): T.S. Eliot's \"The Waste Land\" is characterized by fragmentation and multiple allusions.\nReason (R): The poem reflects the disillusionment and cultural breakdown of the post-World War I era.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": T.S. Eliot's \"The Waste Land\" is characterized by fragmentation and multiple allusions.\nReason (R): The poem reflects the disillusionment and cultural breakdown of the post-World War I era.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -437,7 +437,7 @@
     },
     {
       "id": 40,
-      "question": "The term \"Oedipus Complex\" was coined by:",
+      "question": "The term \"Oedipus Complex\" was coined by",
       "options": [
         "Carl Jung",
         "Sigmund Freud",
@@ -448,7 +448,7 @@
     },
     {
       "id": 41,
-      "question": "In Waiting for Godot, Samuel Beckett explores the theme of:",
+      "question": "In Waiting for Godot, Samuel Beckett explores the theme of",
       "options": [
         "The triumph of human will",
         "The absurdity and meaninglessness of existence",
@@ -470,9 +470,9 @@
     },
     {
       "id": 43,
-      "question": "Assertion (A): Jeanette Winterson's Oranges Are Not the Only Fruit is a postmodern Bildungsroman.\nReason (R): It blends autobiography, fiction, and fantasy to explore the protagonist's coming-of-age.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Jeanette Winterson's Oranges Are Not the Only Fruit is a postmodern Bildungsroman.\nReason (R): It blends autobiography, fiction, and fantasy to explore the protagonist's coming-of-age.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -481,7 +481,7 @@
     },
     {
       "id": 44,
-      "question": "Match the following theorists with their concepts:\nList I: I. Judith Butler, II. Jean Baudrillard, III. Homi K. Bhabha, IV. Gayatri Spivak\nList II: 1. Simulacra and Simulation, 2. Gender Performativity, 3. Hybridity, 4. Subaltern\n\nChoose the correct option:",
+      "question": "Match the following theorists with their concepts:\nList I: I. Judith Butler, II. Jean Baudrillard, III. Homi K. Bhabha, IV. Gayatri Spivak\nList II: 1. Simulacra and Simulation, 2. Gender Performativity, 3. Hybridity, 4. Subaltern\n\nChoose the correct option",
       "options": [
         "I-2, II-1, III-3, IV-4",
         "I-1, II-2, III-4, IV-3",
@@ -503,7 +503,7 @@
     },
     {
       "id": 46,
-      "question": "In The Great Gatsby, the green light at the end of Daisy's dock symbolizes:",
+      "question": "In The Great Gatsby, the green light at the end of Daisy's dock symbolizes",
       "options": [
         "The American Dream and Gatsby's unattainable desires",
         "The wealth of East Egg",
@@ -525,9 +525,9 @@
     },
     {
       "id": 48,
-      "question": "Assertion (A): Beloved by Toni Morrison is based on the story of Margaret Garner, a fugitive slave.\nReason (R): The novel explores the psychological trauma of slavery and its aftermath.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Beloved by Toni Morrison is based on the story of Margaret Garner, a fugitive slave.\nReason (R): The novel explores the psychological trauma of slavery and its aftermath.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -536,7 +536,7 @@
     },
     {
       "id": 49,
-      "question": "Match the following literary terms with their definitions:\nList I: I. Bildungsroman, II. Epistolary novel, III. Denouement, IV. Zeugma\nList II: 1. A novel of formation or education, 2. A novel written in the form of letters, 3. The final resolution of the plot, 4. A figure of speech using a word to modify two others in different senses\n\nChoose the correct option:",
+      "question": "Match the following literary terms with their definitions:\nList I: I. Bildungsroman, II. Epistolary novel, III. Denouement, IV. Zeugma\nList II: 1. A novel of formation or education, 2. A novel written in the form of letters, 3. The final resolution of the plot, 4. A figure of speech using a word to modify two others in different senses\n\nChoose the correct option",
       "options": [
         "I-1, II-2, III-3, IV-4",
         "I-2, II-1, III-4, IV-3",
@@ -547,7 +547,7 @@
     },
     {
       "id": 50,
-      "question": "Things Fall Apart by Chinua Achebe deals with the impact of:",
+      "question": "Things Fall Apart by Chinua Achebe deals with the impact of",
       "options": [
         "French colonialism in Africa",
         "British colonialism and Christian missionaries on Igbo society",
@@ -558,7 +558,7 @@
     },
     {
       "id": 51,
-      "question": "The \"Lost Generation\" writers were a group of American expatriates in:",
+      "question": "The \"Lost Generation\" writers were a group of American expatriates in",
       "options": [
         "London",
         "Paris",
@@ -569,7 +569,7 @@
     },
     {
       "id": 52,
-      "question": "Arthur Miller's Death of a Salesman is a critique of:",
+      "question": "Arthur Miller's Death of a Salesman is a critique of",
       "options": [
         "The healthcare system",
         "The \"American Dream\"",
@@ -580,9 +580,9 @@
     },
     {
       "id": 53,
-      "question": "Assertion (A): Emily Dickinson's poetry is characterized by sharp, epigrammatic brevity and slant rhyme.\nReason (R): She wrote during the American Romantic period, valuing emotion and individualism.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Emily Dickinson's poetry is characterized by sharp, epigrammatic brevity and slant rhyme.\nReason (R): She wrote during the American Romantic period, valuing emotion and individualism.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -591,7 +591,7 @@
     },
     {
       "id": 54,
-      "question": "Match the following American authors with their works:\nList I: I. Nathaniel Hawthorne, II. Herman Melville, III. Walt Whitman, IV. Edgar Allan Poe\nList II: 1. The Scarlet Letter, 2. Moby-Dick, 3. Leaves of Grass, 4. The Fall of the House of Usher\n\nChoose the correct option:",
+      "question": "Match the following American authors with their works:\nList I: I. Nathaniel Hawthorne, II. Herman Melville, III. Walt Whitman, IV. Edgar Allan Poe\nList II: 1. The Scarlet Letter, 2. Moby-Dick, 3. Leaves of Grass, 4. The Fall of the House of Usher\n\nChoose the correct option",
       "options": [
         "I-1, II-2, III-3, IV-4",
         "I-2, II-1, III-4, IV-3",
@@ -602,7 +602,7 @@
     },
     {
       "id": 55,
-      "question": "\"Magic Realism\" is most closely associated with the works of:",
+      "question": "\"Magic Realism\" is most closely associated with the works of",
       "options": [
         "Franz Kafka",
         "Gabriel García Márquez",
@@ -613,7 +613,7 @@
     },
     {
       "id": 56,
-      "question": "The Stranger (L'Étranger) is a novel by:",
+      "question": "The Stranger (L'Étranger) is a novel by",
       "options": [
         "Jean-Paul Sartre",
         "Albert Camus",
@@ -624,9 +624,9 @@
     },
     {
       "id": 57,
-      "question": "Assertion (A): One Hundred Years of Solitude is a seminal work of magic realism.\nReason (R): The novel is set in the fictional town of Macondo and chronicles the Buendía family.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": One Hundred Years of Solitude is a seminal work of magic realism.\nReason (R): The novel is set in the fictional town of Macondo and chronicles the Buendía family.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -646,7 +646,7 @@
     },
     {
       "id": 59,
-      "question": "The term \"Postcolonialism\" refers to:",
+      "question": "The term \"Postcolonialism\" refers to",
       "options": [
         "The period after a country gains independence from colonial rule",
         "The study of colonial expansion",
@@ -657,7 +657,7 @@
     },
     {
       "id": 60,
-      "question": "\"Zeugma\" is a figure of speech that involves:",
+      "question": "\"Zeugma\" is a figure of speech that involves",
       "options": [
         "Exaggeration",
         "The use of a word to modify two other words in different senses",
@@ -668,7 +668,7 @@
     },
     {
       "id": 61,
-      "question": "In The Shadow Lines, Amitav Ghosh primarily deals with:",
+      "question": "In The Shadow Lines, Amitav Ghosh primarily deals with",
       "options": [
         "The history of the British Raj",
         "The partition of India and the nature of borders",
@@ -690,9 +690,9 @@
     },
     {
       "id": 63,
-      "question": "Assertion (A): The Guide by R.K. Narayan explores the transformation of a tour guide into a spiritual figure.\nReason (R): The novel is set in the fictional town of Malgudi.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": The Guide by R.K. Narayan explores the transformation of a tour guide into a spiritual figure.\nReason (R): The novel is set in the fictional town of Malgudi.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -701,7 +701,7 @@
     },
     {
       "id": 64,
-      "question": "Match the following Indian English authors with their works:\nList I: I. Salman Rushdie, II. Arundhati Roy, III. Amitav Ghosh, IV. Kiran Desai\nList II: 1. Midnight's Children, 2. The God of Small Things, 3. The Shadow Lines, 4. The Inheritance of Loss\n\nChoose the correct option:",
+      "question": "Match the following Indian English authors with their works:\nList I: I. Salman Rushdie, II. Arundhati Roy, III. Amitav Ghosh, IV. Kiran Desai\nList II: 1. Midnight's Children, 2. The God of Small Things, 3. The Shadow Lines, 4. The Inheritance of Loss\n\nChoose the correct option",
       "options": [
         "I-1, II-2, III-3, IV-4",
         "I-2, II-1, III-4, IV-3",
@@ -712,7 +712,7 @@
     },
     {
       "id": 65,
-      "question": "The \"stream of consciousness\" technique is most notably used in the novels of:",
+      "question": "The \"stream of consciousness\" technique is most notably used in the novels of",
       "options": [
         "Charles Dickens and George Eliot",
         "Virginia Woolf and James Joyce",
@@ -723,7 +723,7 @@
     },
     {
       "id": 66,
-      "question": "In Heart of Darkness, Joseph Conrad's narrative is framed by:",
+      "question": "In Heart of Darkness, Joseph Conrad's narrative is framed by",
       "options": [
         "An omniscient narrator",
         "Marlow's story within a story",
@@ -734,9 +734,9 @@
     },
     {
       "id": 67,
-      "question": "Assertion (A): The Waste Land is a landmark modernist poem.\nReason (R): It employs fragmentation, multiple allusions, and a complex structure.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": The Waste Land is a landmark modernist poem.\nReason (R): It employs fragmentation, multiple allusions, and a complex structure.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -756,7 +756,7 @@
     },
     {
       "id": 69,
-      "question": "The \"Pre-Raphaelite Brotherhood\" was primarily a movement in:",
+      "question": "The \"Pre-Raphaelite Brotherhood\" was primarily a movement in",
       "options": [
         "Music",
         "Architecture and Painting",
@@ -767,7 +767,7 @@
     },
     {
       "id": 70,
-      "question": "In Jane Eyre, the character Bertha Mason represents:",
+      "question": "In Jane Eyre, the character Bertha Mason represents",
       "options": [
         "The ideal Victorian woman",
         "The repressed and colonial \"other\"",
@@ -789,9 +789,9 @@
     },
     {
       "id": 72,
-      "question": "Assertion (A): Matthew Arnold's \"Dover Beach\" expresses a sense of melancholy and loss of faith.\nReason (R): The poem reflects the Victorian crisis of faith in the face of scientific discoveries.\nChoose the correct option:",
+      "question": "Assertion",
       "options": [
-        "Both A and R are true, and R is the correct explanation of A.",
+        ": Matthew Arnold's \"Dover Beach\" expresses a sense of melancholy and loss of faith.\nReason (R): The poem reflects the Victorian crisis of faith in the face of scientific discoveries.\nChoose the correct option:\n(A) Both A and R are true, and R is the correct explanation of A.",
         "Both A and R are true, but R is NOT the correct explanation of A.",
         "A is true, but R is false.",
         "A is false, but R is true."
@@ -800,7 +800,7 @@
     },
     {
       "id": 73,
-      "question": "Match the following literary periods with their representative authors:\nList I: I. Romantic Period, II. Victorian Period, III. Modern Period, IV. Postmodern Period\nList II: 1. William Wordsworth, 2. Alfred Lord Tennyson, 3. T.S. Eliot, 4. Salman Rushdie\n\nChoose the correct option:",
+      "question": "Match the following literary periods with their representative authors:\nList I: I. Romantic Period, II. Victorian Period, III. Modern Period, IV. Postmodern Period\nList II: 1. William Wordsworth, 2. Alfred Lord Tennyson, 3. T.S. Eliot, 4. Salman Rushdie\n\nChoose the correct option",
       "options": [
         "I-1, II-2, III-3, IV-4",
         "I-2, II-1, III-4, IV-3",
@@ -811,7 +811,7 @@
     },
     {
       "id": 74,
-      "question": "The \"Angry Young Men\" movement was a group of British writers in the:",
+      "question": "The \"Angry Young Men\" movement was a group of British writers in the",
       "options": [
         "1920s",
         "1950s",
@@ -822,7 +822,7 @@
     },
     {
       "id": 75,
-      "question": "In The Birthday Party, Harold Pinter explores themes of:",
+      "question": "In The Birthday Party, Harold Pinter explores themes of",
       "options": [
         "Romantic love",
         "Menace, power, and the breakdown of communication",
