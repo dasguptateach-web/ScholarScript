@@ -1,14 +1,16 @@
-New scholarly paper: "UGC NET English Literature (Short Story Master Test)"
+New scholarly paper: "Ugc Net English (Code 30) - Paper 2"
 
-## UGC NET English Literature
+## UGC NET ENGLISH (Code 30) - PAPER 2
 
-## SHORT STORY MASTER TEST – 75 MCQs
+Model Question Paper (100 MCQs x 2 Marks = 200 Marks)
 
-Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
+**Choose the correct option.**
 
-Instructions: Choose the most appropriate answer for each que
+### Unit 1: Drama
 
-Read the full article for free: https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-literature-short-story-master-test/
+**1.** The phrase "memory of the offence" is central t
 
-#shortstory #ugcnet #englishliterature #mcq #mastertest
+Read the full article for free: https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-paper-2/
+
+#unit #who #english #term #author
 #ScholarScript #EnglishLiterature #FreeEducation
