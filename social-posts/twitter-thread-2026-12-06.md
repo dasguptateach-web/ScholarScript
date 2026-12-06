@@ -12,20 +12,14 @@ Instruction
 https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
 
 --- Tweet 2 ---
- Paper: "The Rape of the Lock (Cantos 1-3)"
+ Paper: "The City in Victorian Poetry"
 
-Short answer type questions and answers on Pope's The Rape of the Lock (Cantos 1-3), covering mock-epic conventions, the sylph machinery, the card ...
+Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
 
-https://dasguptateach-web.github.io/ScholarScript/paper/the-rape-of-the-lock-cantos
+https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
+#victorian #poetry #urban
 
 --- Tweet 3 ---
- Paper: "The Postcolonial Gaze in Wide Sargasso Sea"
-
-Jean Rhys's Wide Sargasso Sea (1966) reimagines Charlotte Bronte's Jane Eyre from the perspective of the silenced Creole woman, Antoinette Cosway. Thi
-
-https://dasguptateach-web.github.io/ScholarScript/paper/the-postcolonial-g
-
---- Tweet 4 ---
  Paper: "UGC NET English Practice Test Contemporary Indian Writing In English"
 
 ## UGC NET English Practice Test Contemporary Indian Writing In English
@@ -36,10 +30,23 @@ https://dasguptateach-web.github.io/ScholarScript/paper/the-postcolonial-g
 
 https://dasguptateach-web.github.io/ScholarScrip
 
+--- Tweet 4 ---
+ Paper: "Ulysses by Tennyson as a Dramatic Monologue"
+
+### Introduction: The Dramatic Monologue and Victorian Anxiety
+
+Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
+
 --- Tweet 5 ---
- Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
+ Paper: "Ugc Net English Paper 2 Most Probable Question Paper December 2026"
 
-An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
+﻿---
+title: "UGC NET English Paper 2: Most Probable Question Paper (December 2026)"
+date: 2026-09-26
+type: paper
+tags: [ugc-net, english, paper-2, mcq
 
-https://dasguptateach-web.github.io/ScholarScript/paper/the
+https://dasguptateach-web.github.io/ScholarScript/
 
