@@ -1,21 +1,4 @@
 --- Tweet 1 ---
- Paper: "The City in Victorian Poetry"
-
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
-
-https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
-#victorian #poetry #urban
-
---- Tweet 2 ---
- Paper: "Ulysses by Tennyson as a Dramatic Monologue"
-
-### Introduction: The Dramatic Monologue and Victorian Anxiety
-
-Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
-
---- Tweet 3 ---
  Paper: "UGC NET English Literature (Short Story Master Test)"
 
 ## UGC NET English Literature
@@ -28,22 +11,21 @@ Instruction
 
 https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
 
+--- Tweet 2 ---
+ Paper: "The Rape of the Lock (Cantos 1-3)"
+
+Short answer type questions and answers on Pope's The Rape of the Lock (Cantos 1-3), covering mock-epic conventions, the sylph machinery, the card ...
+
+https://dasguptateach-web.github.io/ScholarScript/paper/the-rape-of-the-lock-cantos
+
+--- Tweet 3 ---
+ Paper: "The Postcolonial Gaze in Wide Sargasso Sea"
+
+Jean Rhys's Wide Sargasso Sea (1966) reimagines Charlotte Bronte's Jane Eyre from the perspective of the silenced Creole woman, Antoinette Cosway. Thi
+
+https://dasguptateach-web.github.io/ScholarScript/paper/the-postcolonial-g
+
 --- Tweet 4 ---
- Paper: "Ugc Net English (Code 30) - Paper 2"
-
-## UGC NET ENGLISH (Code 30) - PAPER 2
-
-Model Question Paper (100 MCQs x 2 Marks = 200 Marks)
-
-**Choose the correct option.**
-
-### Unit 1: Drama
-
-**1.
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-p
-
---- Tweet 5 ---
  Paper: "UGC NET English Practice Test Contemporary Indian Writing In English"
 
 ## UGC NET English Practice Test Contemporary Indian Writing In English
@@ -53,4 +35,11 @@ https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-
 **1.** The three stories that form th
 
 https://dasguptateach-web.github.io/ScholarScrip
+
+--- Tweet 5 ---
+ Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
+
+An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
+
+https://dasguptateach-web.github.io/ScholarScript/paper/the
 
