@@ -40,17 +40,11 @@ Instruction
 https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
 
 --- Tweet 5 ---
- Paper: "Ugc Net English (Code 30) - Paper 2"
+ Paper: "The Murder Of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers"
 
-## UGC NET ENGLISH (Code 30) - PAPER 2
+The Murder of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers
 
-Model Question Paper (100 MCQs x 2 Marks = 200 Marks)
+## 1. Why is Dr. Sheppard considered one of the most remarkable
 
-**Choose the correct option.**
-
-### Unit 1: Drama
-
-**1.
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-p
+https://dasguptateach-web.githu
 
