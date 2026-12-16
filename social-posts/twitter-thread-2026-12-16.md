@@ -1,10 +1,15 @@
 --- Tweet 1 ---
- Paper: "The City in Victorian Poetry"
+ Paper: "UGC NET English Literature (Short Story Master Test)"
 
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
+## UGC NET English Literature
 
-https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
-#victorian #poetry #urban
+## SHORT STORY MASTER TEST – 75 MCQs
+
+Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
+
+Instruction
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
 
 --- Tweet 2 ---
  Paper: "UGC NET English Practice Test Contemporary Indian Writing In English"
@@ -18,6 +23,27 @@ https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
 https://dasguptateach-web.github.io/ScholarScrip
 
 --- Tweet 3 ---
+ Paper: "Tonight I Can Write"
+
+## 1. Introduction: The Poet and the Poem
+
+Pablo Neruda (1904–1973), born Ricardo Eliécer Neftalí Reyes Basoalto in Parral, Chile, is one of the most 
+
+https://dasguptateach-web.github.io/ScholarScript/paper/tonight-i-can-write/
+#love #poem #lines
+
+--- Tweet 4 ---
+ Paper: "Ugc Net English Paper 2 Most Probable Question Paper December 2026"
+
+﻿---
+title: "UGC NET English Paper 2: Most Probable Question Paper (December 2026)"
+date: 2026-09-26
+type: paper
+tags: [ugc-net, english, paper-2, mcq
+
+https://dasguptateach-web.github.io/ScholarScript/
+
+--- Tweet 5 ---
  Paper: "Ulysses by Tennyson as a Dramatic Monologue"
 
 ### Introduction: The Dramatic Monologue and Victorian Anxiety
@@ -25,26 +51,4 @@ https://dasguptateach-web.github.io/ScholarScrip
 Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
 
 https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
-
---- Tweet 4 ---
- Paper: "UGC NET English Literature (Short Story Master Test)"
-
-## UGC NET English Literature
-
-## SHORT STORY MASTER TEST – 75 MCQs
-
-Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
-
-Instruction
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
-
---- Tweet 5 ---
- Paper: "The Murder Of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers"
-
-The Murder of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers
-
-## 1. Why is Dr. Sheppard considered one of the most remarkable
-
-https://dasguptateach-web.githu
 
