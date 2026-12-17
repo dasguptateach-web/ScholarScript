@@ -2,6 +2,35 @@
 
 Here's what's new on ScholarScript:
 
+## The City in Victorian Poetry
+*Type: Scholarly Paper*
+*By: Dr. Mark Rivera*
+
+Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/)
+
+## UGC NET English Practice Test Contemporary Indian Writing In English
+*Type: Scholarly Paper*
+
+ UGC NET English Practice Test Contemporary Indian Writing In English
+
+75 questions (75 with answer keys)
+
+1. The three stories that form the 'Hema and Kaushik' sequence in Jhumpa Lahiri's Unaccustome
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-practice-test-contemporay-indian-writing-in-english-mcq-test/)
+
+## Ulysses by Tennyson as a Dramatic Monologue
+*Type: Scholarly Paper*
+*By: D. Dasgupta*
+
+ Introduction: The Dramatic Monologue and Victorian Anxiety
+
+Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic monologue, a form that Robert Langbaum defines as a p
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennyson-as-a-dramatic-monologue/)
+
 ## UGC NET English Literature (Short Story Master Test)
 *Type: Scholarly Paper*
 
@@ -15,67 +44,24 @@ Instructions: Choose the most appropriate answer for each questio
 
 [Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-literature-short-story-master-test/)
 
-## UGC NET English Practice Test Contemporary Indian Writing In English
+## The Murder Of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers
 *Type: Scholarly Paper*
 
- UGC NET English Practice Test Contemporary Indian Writing In English
+The Murder of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers
 
-75 questions (75 with answer keys)
+ 1. Why is Dr. Sheppard considered one of the most remarkable narrators in detective fiction?
 
-1. The three stories that form the 'Hema and Kaushik' sequence in Jhumpa Lahiri's Unaccustome
+Dr. James Sheppard
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-practice-test-contemporay-indian-writing-in-english-mcq-test/)
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-murder-of-roger-ackroyd-10-most-important-short-answer-type-questions-answers/)
 
-## Ugc Net English Paper 2 Most Probable Question Paper December 2026
-*Type: Scholarly Paper*
-
-﻿---
-title: "UGC NET English Paper 2: Most Probable Question Paper (December 2026)"
-date: 2026-09-26
-type: paper
-tags: ugc-net, english, paper-2, mcq, practice-test
----
- 75 Questions · 150 Marks (2 Ma
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-2-most-probable-question-paper-december-2026/)
-
-## Ulysses by Tennyson as a Dramatic Monologue
+## The Postcolonial Gaze in Wide Sargasso Sea
 *Type: Scholarly Paper*
 *By: D. Dasgupta*
 
- Introduction: The Dramatic Monologue and Victorian Anxiety
+Jean Rhys's Wide Sargasso Sea (1966) reimagines Charlotte Bronte's Jane Eyre from the perspective of the silenced Creole woman, Antoinette Cosway. This paper argues that Rhys deploys the postcolonial 
 
-Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic monologue, a form that Robert Langbaum defines as a p
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennyson-as-a-dramatic-monologue/)
-
-## UGC NET English Paper 2: Most Probable Question Paper (Set 2)
-*Type: Scholarly Paper*
-
- 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
-
-UGC NET English Paper 2: Most Probable Question Paper (Set 2)
-
-Time: 2 Hours
-Total Marks: 150 (75 Questions x 2 Marks)
-Negativ
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-2-most-probable-question-paper-set-2/)
-
-## The City in Victorian Poetry
-*Type: Scholarly Paper*
-*By: Dr. Mark Rivera*
-
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/)
-
-## UGC NET English Paper II - Advanced Practice Test
-*Type: Scholarly Paper*
-
-(50 MCQs x 2 marks = 100 marks)
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/)
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-postcolonial-gaze-in-wide-sargasso-sea/)
 
 ## Ugc Net English (Code 30) - Paper 2
 *Type: Scholarly Paper*
@@ -92,23 +78,32 @@ Choose the correct option.
 
 [Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-paper-2/)
 
-## The Elizabethan Age
+## Ugc Net English Paper 2 Most Probable Question Paper December 2026
 *Type: Scholarly Paper*
 
-The term 'the Elizabethan Age' is a very vague and flexible one. Strictly speaking, it may be said to be even misleading. Although titles like 'Jac...
+﻿---
+title: "UGC NET English Paper 2: Most Probable Question Paper (December 2026)"
+date: 2026-09-26
+type: paper
+tags: ugc-net, english, paper-2, mcq, practice-test
+---
+ 75 Questions · 150 Marks (2 Ma
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-elizabethan-age/)
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-2-most-probable-question-paper-december-2026/)
 
-## The Girl Who Can
+## UGC NET English Paper II - Advanced Practice Test
 *Type: Scholarly Paper*
 
-A Comprehensive Study Guide for WBSU English Honours (Semester VII) — Ama Ata Aidoo's "The Girl Who Can"
+(50 MCQs x 2 marks = 100 marks)
 
- Introduction: A Voice from the Continent
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/)
 
-Ama Ata Aidoo (1942-2023) was a seminal Ghanaian au
+## The Rape of the Lock (Cantos 1-3)
+*Type: Scholarly Paper*
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-girl-who-can/)
+Short answer type questions and answers on Pope's The Rape of the Lock (Cantos 1-3), covering mock-epic conventions, the sylph machinery, the card ...
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-rape-of-the-lock-cantos-13/)
 
 ---
 *Automatically generated by ScholarScript Marketing Agent*
