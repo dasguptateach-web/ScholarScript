@@ -1,8 +1,12 @@
-New scholarly paper by Dr. Mark Rivera: "The City in Victorian Poetry"
+New scholarly paper: "UGC NET English Practice Test Contemporary Indian Writing In English"
 
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
+## UGC NET English Practice Test Contemporary Indian Writing In English
 
-Read the full article for free: https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
+**75 questions** (75 with answer keys)
 
-#victorian #poetry #urban #industrial #tennyson #arnold
+**1.** The three stories that form the 'Hema and Kaushik' sequence in Jhumpa Lahiri's U
+
+Read the full article for free: https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-practice-test-contemporay-indian-writing-in-english-mcq-test/
+
+#test #mcq #practice #ugcnet #indianwriting
 #ScholarScript #EnglishLiterature #FreeEducation
