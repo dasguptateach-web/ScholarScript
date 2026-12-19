@@ -21,28 +21,29 @@ Time: 2 Hou
 https://dasguptateach-web.github.io/ScholarScript/paper
 
 --- Tweet 3 ---
- Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
+ Paper: "The City in Victorian Poetry"
 
-An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
+Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
 
-https://dasguptateach-web.github.io/ScholarScript/paper/the
+https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
+#victorian #poetry #urban
 
 --- Tweet 4 ---
- Paper: "The Murder Of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers"
+ Paper: "Ugc Net English Paper 2 Most Probable Question Paper December 2026"
 
-The Murder of Roger Ackroyd – 10 Most Important Short Answer Type Questions & Answers
+﻿---
+title: "UGC NET English Paper 2: Most Probable Question Paper (December 2026)"
+date: 2026-09-26
+type: paper
+tags: [ugc-net, english, paper-2, mcq
 
-## 1. Why is Dr. Sheppard considered one of the most remarkable
-
-https://dasguptateach-web.githu
+https://dasguptateach-web.github.io/ScholarScript/
 
 --- Tweet 5 ---
- Paper: "Tonight I Can Write"
+ Paper: "UGC NET English Paper II - Advanced Practice Test"
 
-## 1. Introduction: The Poet and the Poem
+(50 MCQs x 2 marks = 100 marks)
 
-Pablo Neruda (1904–1973), born Ricardo Eliécer Neftalí Reyes Basoalto in Parral, Chile, is one of the most 
-
-https://dasguptateach-web.github.io/ScholarScript/paper/tonight-i-can-write/
-#love #poem #lines
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/
+#line #iambic #spondee
 
