@@ -21,27 +21,29 @@ Time: 2 Hou
 https://dasguptateach-web.github.io/ScholarScript/paper
 
 --- Tweet 3 ---
- Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
-
-An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
-
-https://dasguptateach-web.github.io/ScholarScript/paper/the
-
---- Tweet 4 ---
- Paper: "Tonight I Can Write"
-
-## 1. Introduction: The Poet and the Poem
-
-Pablo Neruda (1904–1973), born Ricardo Eliécer Neftalí Reyes Basoalto in Parral, Chile, is one of the most 
-
-https://dasguptateach-web.github.io/ScholarScript/paper/tonight-i-can-write/
-#love #poem #lines
-
---- Tweet 5 ---
  Paper: "The City in Victorian Poetry"
 
 Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
 
 https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
 #victorian #poetry #urban
+
+--- Tweet 4 ---
+ Paper: "Ugc Net English Paper 2 Most Probable Question Paper December 2026"
+
+﻿---
+title: "UGC NET English Paper 2: Most Probable Question Paper (December 2026)"
+date: 2026-09-26
+type: paper
+tags: [ugc-net, english, paper-2, mcq
+
+https://dasguptateach-web.github.io/ScholarScript/
+
+--- Tweet 5 ---
+ Paper: "UGC NET English Paper II - Advanced Practice Test"
+
+(50 MCQs x 2 marks = 100 marks)
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/
+#line #iambic #spondee
 
