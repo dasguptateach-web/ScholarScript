@@ -38,9 +38,12 @@ Time: 2 Hou
 https://dasguptateach-web.github.io/ScholarScript/paper
 
 --- Tweet 5 ---
- Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
+ Paper: "Tonight I Can Write"
 
-An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
+## 1. Introduction: The Poet and the Poem
 
-https://dasguptateach-web.github.io/ScholarScript/paper/the
+Pablo Neruda (1904–1973), born Ricardo Eliécer Neftalí Reyes Basoalto in Parral, Chile, is one of the most 
+
+https://dasguptateach-web.github.io/ScholarScript/paper/tonight-i-can-write/
+#love #poem #lines
 
