@@ -10,37 +10,37 @@
 https://dasguptateach-web.github.io/ScholarScrip
 
 --- Tweet 2 ---
- Paper: "The City in Victorian Poetry"
+ Paper: "UGC NET English Paper II - Advanced Practice Test"
 
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
+(50 MCQs x 2 marks = 100 marks)
 
-https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
-#victorian #poetry #urban
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/
+#line #iambic #spondee
 
 --- Tweet 3 ---
- Paper: "Ulysses by Tennyson as a Dramatic Monologue"
-
-### Introduction: The Dramatic Monologue and Victorian Anxiety
-
-Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
-
---- Tweet 4 ---
- Paper: "UGC NET English Paper 2: Most Probable Question Paper (Set 2)"
-
-## 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
-
-UGC NET English Paper 2: Most Probable Question Paper (Set 2)
-
-Time: 2 Hou
-
-https://dasguptateach-web.github.io/ScholarScript/paper
-
---- Tweet 5 ---
  Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
 
 An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
 
 https://dasguptateach-web.github.io/ScholarScript/paper/the
+
+--- Tweet 4 ---
+ Paper: "The Rape of the Lock (Cantos 1-3)"
+
+Short answer type questions and answers on Pope's The Rape of the Lock (Cantos 1-3), covering mock-epic conventions, the sylph machinery, the card ...
+
+https://dasguptateach-web.github.io/ScholarScript/paper/the-rape-of-the-lock-cantos
+
+--- Tweet 5 ---
+ Paper: "UGC NET English Literature (Short Story Master Test)"
+
+## UGC NET English Literature
+
+## SHORT STORY MASTER TEST – 75 MCQs
+
+Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
+
+Instruction
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
 
