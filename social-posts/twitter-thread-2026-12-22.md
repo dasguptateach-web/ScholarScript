@@ -18,20 +18,6 @@ https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii
 #line #iambic #spondee
 
 --- Tweet 3 ---
- Paper: "The Solitude Of Alexander Selkirk As A Dramatic Monologue"
-
-An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
-
-https://dasguptateach-web.github.io/ScholarScript/paper/the
-
---- Tweet 4 ---
- Paper: "The Rape of the Lock (Cantos 1-3)"
-
-Short answer type questions and answers on Pope's The Rape of the Lock (Cantos 1-3), covering mock-epic conventions, the sylph machinery, the card ...
-
-https://dasguptateach-web.github.io/ScholarScript/paper/the-rape-of-the-lock-cantos
-
---- Tweet 5 ---
  Paper: "UGC NET English Literature (Short Story Master Test)"
 
 ## UGC NET English Literature
@@ -43,4 +29,28 @@ Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
 Instruction
 
 https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
+
+--- Tweet 4 ---
+ Paper: "Ulysses by Tennyson as a Dramatic Monologue"
+
+### Introduction: The Dramatic Monologue and Victorian Anxiety
+
+Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
+
+--- Tweet 5 ---
+ Paper: "Ugc Net English (Code 30) - Paper 2"
+
+## UGC NET ENGLISH (Code 30) - PAPER 2
+
+Model Question Paper (100 MCQs x 2 Marks = 200 Marks)
+
+**Choose the correct option.**
+
+### Unit 1: Drama
+
+**1.
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-p
 
