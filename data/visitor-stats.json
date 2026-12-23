@@ -1,10 +1,10 @@
 {
-  "today": 328,
-  "month": 14687,
-  "year": 96517,
-  "total": 104910,
+  "today": 340,
+  "month": 14688,
+  "year": 96527,
+  "total": 104921,
   "daily_average": 639,
   "month_projection": 19809,
-  "updated": "2026-12-23T14:46:49.244605+00:00",
+  "updated": "2026-12-23T20:29:53.491374+00:00",
   "note": "Includes launch baseline. Add GOATCOUNTER_TOKEN secret for live GoatCounter data."
 }
