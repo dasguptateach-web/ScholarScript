@@ -10,23 +10,21 @@
 https://dasguptateach-web.github.io/ScholarScrip
 
 --- Tweet 2 ---
- Paper: "UGC NET English Paper 2: Most Probable Question Paper (Set 2)"
+ Paper: "UGC NET English Paper II - Advanced Practice Test"
 
-## 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
+(50 MCQs x 2 marks = 100 marks)
 
-UGC NET English Paper 2: Most Probable Question Paper (Set 2)
-
-Time: 2 Hou
-
-https://dasguptateach-web.github.io/ScholarScript/paper
+https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/
+#line #iambic #spondee
 
 --- Tweet 3 ---
- Paper: "The City in Victorian Poetry"
+ Paper: "Ulysses by Tennyson as a Dramatic Monologue"
 
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
+### Introduction: The Dramatic Monologue and Victorian Anxiety
 
-https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
-#victorian #poetry #urban
+Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
+
+https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
 
 --- Tweet 4 ---
  Paper: "Ugc Net English Paper 2 Most Probable Question Paper December 2026"
@@ -40,10 +38,10 @@ tags: [ugc-net, english, paper-2, mcq
 https://dasguptateach-web.github.io/ScholarScript/
 
 --- Tweet 5 ---
- Paper: "UGC NET English Paper II - Advanced Practice Test"
+ Paper: "The City in Victorian Poetry"
 
-(50 MCQs x 2 marks = 100 marks)
+Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
 
-https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/
-#line #iambic #spondee
+https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
+#victorian #poetry #urban
 
