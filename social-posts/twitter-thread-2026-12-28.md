@@ -10,34 +10,33 @@
 https://dasguptateach-web.github.io/ScholarScrip
 
 --- Tweet 2 ---
- Paper: "UGC NET English Paper II - Advanced Practice Test"
+ Paper: "UGC NET English Paper 2: Most Probable Question Paper (Set 2)"
 
-(50 MCQs x 2 marks = 100 marks)
+## 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
 
-https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/
-#line #iambic #spondee
+UGC NET English Paper 2: Most Probable Question Paper (Set 2)
+
+Time: 2 Hou
+
+https://dasguptateach-web.github.io/ScholarScript/paper
 
 --- Tweet 3 ---
- Paper: "UGC NET English Literature (Short Story Master Test)"
+ Paper: "Tonight I Can Write"
 
-## UGC NET English Literature
+## 1. Introduction: The Poet and the Poem
 
-## SHORT STORY MASTER TEST – 75 MCQs
+Pablo Neruda (1904–1973), born Ricardo Eliécer Neftalí Reyes Basoalto in Parral, Chile, is one of the most 
 
-Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
-
-Instruction
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-
+https://dasguptateach-web.github.io/ScholarScript/paper/tonight-i-can-write/
+#love #poem #lines
 
 --- Tweet 4 ---
- Paper: "Ulysses by Tennyson as a Dramatic Monologue"
+ Paper: "The City in Victorian Poetry"
 
-### Introduction: The Dramatic Monologue and Victorian Anxiety
+Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
 
-Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic 
-
-https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennys
+https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
+#victorian #poetry #urban
 
 --- Tweet 5 ---
  Paper: "Ugc Net English Paper 2 Most Probable Question Paper December 2026"

@@ -13,35 +13,35 @@ Here's what's new on ScholarScript:
 
 [Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-practice-test-contemporay-indian-writing-in-english-mcq-test/)
 
-## UGC NET English Paper II - Advanced Practice Test
+## UGC NET English Paper 2: Most Probable Question Paper (Set 2)
 *Type: Scholarly Paper*
 
-(50 MCQs x 2 marks = 100 marks)
+ 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/)
+UGC NET English Paper 2: Most Probable Question Paper (Set 2)
 
-## UGC NET English Literature (Short Story Master Test)
+Time: 2 Hours
+Total Marks: 150 (75 Questions x 2 Marks)
+Negativ
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-2-most-probable-question-paper-set-2/)
+
+## Tonight I Can Write
 *Type: Scholarly Paper*
 
- UGC NET English Literature
+ 1. Introduction: The Poet and the Poem
 
- SHORT STORY MASTER TEST – 75 MCQs
+Pablo Neruda (1904–1973), born Ricardo Eliécer Neftalí Reyes Basoalto in Parral, Chile, is one of the most widely read and beloved poets of the twentieth centu
 
-Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/tonight-i-can-write/)
 
-Instructions: Choose the most appropriate answer for each questio
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-literature-short-story-master-test/)
-
-## Ulysses by Tennyson as a Dramatic Monologue
+## The City in Victorian Poetry
 *Type: Scholarly Paper*
-*By: D. Dasgupta*
+*By: Dr. Mark Rivera*
 
- Introduction: The Dramatic Monologue and Victorian Anxiety
+Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
 
-Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic monologue, a form that Robert Langbaum defines as a p
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennyson-as-a-dramatic-monologue/)
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/)
 
 ## Ugc Net English Paper 2 Most Probable Question Paper December 2026
 *Type: Scholarly Paper*
@@ -56,53 +56,57 @@ tags: ugc-net, english, paper-2, mcq, practice-test
 
 [Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-2-most-probable-question-paper-december-2026/)
 
-## The City in Victorian Poetry
-*Type: Scholarly Paper*
-*By: Dr. Mark Rivera*
-
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/)
-
-## UGC NET English Paper 2: Most Probable Question Paper (Set 2)
+## UGC NET English Paper II - Advanced Practice Test
 *Type: Scholarly Paper*
 
- 75 Questions · 150 Marks (2 Marks Each) · 2 Hours · No Negative Marking
+(50 MCQs x 2 marks = 100 marks)
 
-UGC NET English Paper 2: Most Probable Question Paper (Set 2)
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-ii/)
 
-Time: 2 Hours
-Total Marks: 150 (75 Questions x 2 Marks)
-Negativ
+## Ulysses by Tennyson as a Dramatic Monologue
+*Type: Scholarly Paper*
+*By: D. Dasgupta*
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-paper-2-most-probable-question-paper-set-2/)
+ Introduction: The Dramatic Monologue and Victorian Anxiety
 
-## The Solitude Of Alexander Selkirk As A Dramatic Monologue
+Alfred Lord Tennyson's "Ulysses" (1842) stands as the prototypical Victorian dramatic monologue, a form that Robert Langbaum defines as a p
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ulysses-by-tennyson-as-a-dramatic-monologue/)
+
+## UGC NET English Literature (Short Story Master Test)
 *Type: Scholarly Paper*
 
-An analysis of William Cowper's The Solitude of Alexander Selkirk as a precursor to the dramatic monologue, examining the speaker's psychological c...
+ UGC NET English Literature
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-solitude-of-alexander-selkirk-as-a-dramatic-monologue/)
+ SHORT STORY MASTER TEST – 75 MCQs
 
-## The Rape of the Lock (Cantos 1-3)
+Based on 20 Years of Exam Patterns • 2 Marks Each • Total: 150 Marks
+
+Instructions: Choose the most appropriate answer for each questio
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-literature-short-story-master-test/)
+
+## Ugc Net English (Code 30) - Paper 2
 *Type: Scholarly Paper*
 
-Short answer type questions and answers on Pope's The Rape of the Lock (Cantos 1-3), covering mock-epic conventions, the sylph machinery, the card ...
+ UGC NET ENGLISH (Code 30) - PAPER 2
 
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-rape-of-the-lock-cantos-13/)
+Model Question Paper (100 MCQs x 2 Marks = 200 Marks)
 
-## The Final Solution Debojyoti Dasgupta Ebook
+Choose the correct option.
+
+ Unit 1: Drama
+
+1. The phrase "memory of the offence" is central to which Shake
+
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-code-30-paper-2/)
+
+## The Elizabethan Age
 *Type: Scholarly Paper*
 
- Manik Bandopadhyay's "The Final Solution" — A Comprehensive Study Guide
+The term 'the Elizabethan Age' is a very vague and flexible one. Strictly speaking, it may be said to be even misleading. Although titles like 'Jac...
 
-Debojyoti Dasgupta · Advanced Academic Edition
-
-Partition · Refugee Crisis · Women's Agency · Violence · Gender · Class
-
- Cont
-
-[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-final-solution-debojyoti-dasgupta-ebook/)
+[Read more](https://dasguptateach-web.github.io/ScholarScript/paper/the-elizabethan-age/)
 
 ---
 *Automatically generated by ScholarScript Marketing Agent*
