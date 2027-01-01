@@ -1,10 +1,14 @@
-Scholarly Paper: "The City in Victorian Poetry"
+Scholarly Paper: "UGC NET English Practice Test Contemporary Indian Writing In English"
 
-Exploring representations of the Victorian city in the poetry of Tennyson, Arnold, and Browning.
+## UGC NET English Practice Test Contemporary Indian Writing In English
 
-Read more: https://dasguptateach-web.github.io/ScholarScript/paper/victorian-poetry/
+**75 questions** (75 with answer keys)
 
-#victorian | #poetry | #urban | #industrial | #tennyson
+**1.** The three stories that form the 'Hema and Kaushik' sequence in Jhumpa Lahiri's U
+
+Read more: https://dasguptateach-web.github.io/ScholarScript/paper/ugc-net-english-practice-test-contemporay-indian-writing-in-english-mcq-test/
+
+#test | #mcq | #practice | #ugc-net | #indian-writing
 
 ---
 
